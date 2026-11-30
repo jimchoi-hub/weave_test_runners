@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["stage_id", "session_id", "user_id", "definition", "capability_list", "extraction_results", "missing_targets", "capability_requests"],
+  "properties": {
+    "stage_id": {"type": "null"},
+    "session_id": {"type": "string"},
+    "user_id": {"type": "string"},
+    "definition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version"],
+      "properties": {"id": {"type": "null"}, "version": {"type": "null"}}
+    },
+    "capability_list": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version"],
+      "properties": {
+        "id": {"type": "string", "const": "chat_capability_list"},
+        "version": {"type": "string", "const": "1.0"}
+      }
+    },
+    "extraction_results": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["target_id", "description", "extracted_value", "target_satisfied"],
+        "properties": {
+          "target_id": {"type": "null"},
+          "description": {"type": "null"},
+          "extracted_value": {"type": "null"},
+          "target_satisfied": {"type": "null"}
+        }
+      }
+    },
+    "missing_targets": {"type": "null"},
+    "capability_requests": {
+      "type": "array",
+      "maxItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["capability_id", "description", "extracted_value", "confidence"],
+        "properties": {
+          "capability_id": {"type": "string"},
+          "description": {"type": "string"},
+          "extracted_value": {"type": ["array", "boolean", "number", "object", "string"]},
+          "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+        }
+      }
+    }
+  }
+}

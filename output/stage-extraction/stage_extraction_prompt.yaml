@@ -1,0 +1,6 @@
+stage_extraction_prompt:
+  identity:
+    id: stage_extraction_prompt
+    version: '1.1'
+    category: operation
+  prompt_file: stage_extraction_prompt.txt

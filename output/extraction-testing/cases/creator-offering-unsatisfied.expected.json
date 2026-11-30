@@ -1,0 +1,25 @@
+{
+  "extraction_id": "f3ebda02-ebc5-5d06-a986-6879f9d5b928",
+  "stage_id": "what_they_want_to_share",
+  "session_id": "session_mock_profile",
+  "user_id": "user_mock_creator",
+  "definition": {
+    "id": "creator_profile_interview",
+    "version": 1
+  },
+  "capability_list": {
+    "version": null
+  },
+  "extraction_results": [
+    {
+      "target_id": "offering",
+      "description": "The product, service, session, or experience the creator offers or hopes to offer.",
+      "extracted_value": null,
+      "target_satisfied": false
+    }
+  ],
+  "missing_targets": [
+    "offering"
+  ],
+  "capability_requests": []
+}

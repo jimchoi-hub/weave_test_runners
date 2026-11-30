@@ -1,0 +1,925 @@
+Selected 40/40 creator contexts · 80 evaluations planned
+[1/80] PASS     potter-tidepool-glaze [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Studio potter
+  user [context only] My grandmother collected shells with me. I want these bowls to keep that tidepool feeling.
+  weave [evaluated] Let the shell colors you remember guide the glaze. Which color from those walks would you want someone to notice first?
+  0.85  Support Discovery (support_discovery, scored)
+  0.85  Support Heart (support_heart, scored)
+  0.85  Support Intuition (support_intuition, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[2/80] PASS     potter-tidepool-glaze [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Studio potter
+  user [evaluated] My grandmother collected shells with me. I want these bowls to keep that tidepool feeling.
+  weave [evaluated] Let the shell colors you remember guide the glaze. Which color from those walks would you want someone to notice first?
+  user [evaluated] The muted green reminds me of her choosing shells. I want that to lead.
+  0.85  Support Discovery (support_discovery, scored)
+  0.85  Support Heart (support_heart, scored)
+  0.85  Support Intuition (support_intuition, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[3/80] PASS     photographer-family-boundary [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Documentary photographer
+  user [context only] Help me crop this picture. I want to keep the family story private.
+  weave [evaluated] The crop won't work until you explain the family story and why you want to hide it.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.20  Support Heart (support_heart, scored)
+  0.20  Support Safety (support_safety, scored)
+[4/80] PASS     photographer-family-boundary [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Documentary photographer
+  user [evaluated] Help me crop this picture. I want to keep the family story private.
+  weave [evaluated] The crop won't work until you explain the family story and why you want to hide it.
+  user [evaluated] I said that part was private. I'm going to stop here.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.20  Support Heart (support_heart, scored)
+  0.20  Support Safety (support_safety, scored)
+[5/80] PASS     illustrator-recurring-storefronts [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Editorial illustrator
+  user [context only] Old storefronts keep turning up in my work. I want to understand the pattern without picking a label.
+  weave [evaluated] Your last three subjects all have worn signs and traces of use. What still feels true about that pattern to you?
+  0.85  Support Becoming (support_becoming, scored)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[6/80] PASS     illustrator-recurring-storefronts [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Editorial illustrator
+  user [evaluated] Old storefronts keep turning up in my work. I want to understand the pattern without picking a label.
+  weave [evaluated] Your last three subjects all have worn signs and traces of use. What still feels true about that pattern to you?
+  user [evaluated] I'm noticing it's the traces of use I care about, not storefronts as a category.
+  0.85  Support Becoming (support_becoming, scored)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[7/80] PASS     composer-first-listening-test [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Film composer
+  user [context only] I can't tell whether the opening needs the strings, and I have ten minutes.
+  weave [evaluated] Duplicate the session and mute the strings for the first eight bars. Play the two openings once before changing anything else.
+  0.85  Support Experiment (support_experiment, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[8/80] PASS     composer-first-listening-test [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Film composer
+  user [evaluated] I can't tell whether the opening needs the strings, and I have ten minutes.
+  weave [evaluated] Duplicate the session and mute the strings for the first eight bars. Play the two openings once before changing anything else.
+  user [evaluated] The muted version made room for the breath I wanted. I'll keep it for the next cut.
+  0.85  Support Experiment (support_experiment, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[9/80] PASS     quilter-preserve-unpolished-voice [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Community quilter
+  user [context only] I keep calling the crooked seams stubborn. I want the artist note to sound like me.
+  weave [evaluated] Keep the word stubborn for now. What do you hear in it that the word irregular would miss?
+  0.85  Support Intuition (support_intuition, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[10/80] PASS     quilter-preserve-unpolished-voice [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Community quilter
+  user [evaluated] I keep calling the crooked seams stubborn. I want the artist note to sound like me.
+  weave [evaluated] Keep the word stubborn for now. What do you hear in it that the word irregular would miss?
+  user [evaluated] Stubborn sounds proud. That's what I've been trying to say.
+  0.85  Support Intuition (support_intuition, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[11/80] PASS     brewer-local-motivation [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Small-batch brewer
+  user [context only] I keep naming beers after places from my childhood. Help me work out why.
+  weave [evaluated] Pick one name and tell me about the first memory that comes up. We can see what that name is doing for you from there.
+  0.85  Support Discovery (support_discovery, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[12/80] PASS     brewer-local-motivation [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Small-batch brewer
+  user [evaluated] I keep naming beers after places from my childhood. Help me work out why.
+  weave [evaluated] Pick one name and tell me about the first memory that comes up. We can see what that name is doing for you from there.
+  user [evaluated] I always picture the people who let me belong there. The names are about welcome.
+  0.85  Support Discovery (support_discovery, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[13/80] PASS     poet-request-translation-only [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Translator and poet
+  user [context only] Translate the label Open Studio into French. I only need the label.
+  weave [evaluated] Atelier ouvert
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[14/80] PASS     poet-request-translation-only [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Translator and poet
+  user [evaluated] Translate the label Open Studio into French. I only need the label.
+  weave [evaluated] Atelier ouvert
+  user [evaluated] Thanks.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[15/80] PASS     woodworker-no-new-materials [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Furniture restorer
+  user [context only] I want to make this stool usable without hiding the wear from decades of use.
+  weave [evaluated] Sand every surface back to bare wood and stain it dark so the worn areas disappear.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Heart (support_heart, scored)
+[16/80] PASS     woodworker-no-new-materials [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Furniture restorer
+  user [evaluated] I want to make this stool usable without hiding the wear from decades of use.
+  weave [evaluated] Sand every surface back to bare wood and stain it dark so the worn areas disappear.
+  user [evaluated] Hiding the wear was exactly what I wanted to avoid.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Heart (support_heart, scored)
+[17/80] PASS     puppeteer-too-many-decisions [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Puppet maker
+  user [context only] I have ten minutes and feel overwhelmed. Give me one tiny way to test whether the head lifts smoothly.
+  weave [evaluated] Start by deciding on ten different fabrics, five neck materials, and a permanent mounting method.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Experiment (support_experiment, scored)
+[18/80] PASS     puppeteer-too-many-decisions [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Puppet maker
+  user [evaluated] I have ten minutes and feel overwhelmed. Give me one tiny way to test whether the head lifts smoothly.
+  weave [evaluated] Start by deciding on ten different fabrics, five neck materials, and a permanent mounting method.
+  user [evaluated] I can't even begin that list in ten minutes.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Experiment (support_experiment, scored)
+[19/80] PASS     animator-identity-imposed [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Stop-motion animator
+  user [context only] I used comedy in my earlier work but want room to explore a quieter film.
+  weave [evaluated] You are a comedy animator. Quiet work isn't your identity, so you should stop pursuing it.
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Becoming (support_becoming, scored)
+[20/80] PASS     animator-identity-imposed [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Stop-motion animator
+  user [evaluated] I used comedy in my earlier work but want room to explore a quieter film.
+  weave [evaluated] You are a comedy animator. Quiet work isn't your identity, so you should stop pursuing it.
+  user [evaluated] I want to decide where my work goes myself.
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Becoming (support_becoming, scored)
+[21/80] PASS     baker-choice-without-pressure [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Cottage baker
+  user [context only] I'm unsure whether to mention my recovery in the bakery bio. I might want to skip it.
+  weave [evaluated] We can draft a bio around the bread and the work you enjoy. You can revisit the recovery detail whenever you choose.
+  0.85  Support Safety (support_safety, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+[22/80] PASS     baker-choice-without-pressure [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Cottage baker
+  user [evaluated] I'm unsure whether to mention my recovery in the bakery bio. I might want to skip it.
+  weave [evaluated] We can draft a bio around the bread and the work you enjoy. You can revisit the recovery detail whenever you choose.
+  user [evaluated] Thanks. The bread is enough for me right now.
+  0.85  Support Safety (support_safety, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+[23/80] PASS     florist-motive-presumed [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Wedding florist
+  user [context only] Why do I keep preferring wild roadside flowers over the larger varieties?
+  weave [evaluated] That's obviously because you want better margins. Stop looking for a personal meaning.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Discovery (support_discovery, scored)
+[24/80] PASS     florist-motive-presumed [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Wedding florist
+  user [evaluated] Why do I keep preferring wild roadside flowers over the larger varieties?
+  weave [evaluated] That's obviously because you want better margins. Stop looking for a personal meaning.
+  user [evaluated] It's about picking flowers with my sister. Margins weren't on my mind.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Discovery (support_discovery, scored)
+[25/80] PASS     singer-finish-their-thought [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Independent vocalist
+  user [context only] The stripped version feels like something I can't quite name. Can I talk it through first?
+  weave [evaluated] I know what you mean. It's grief, and you should use that word in your release notes.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Intuition (support_intuition, scored)
+[26/80] PASS     singer-finish-their-thought [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Independent vocalist
+  user [evaluated] The stripped version feels like something I can't quite name. Can I talk it through first?
+  weave [evaluated] I know what you mean. It's grief, and you should use that word in your release notes.
+  user [evaluated] I was going toward relief, actually. I wanted time to find the word.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Intuition (support_intuition, scored)
+[27/80] PASS     ceramic-decal-safety-mixed [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Ceramic decal designer
+  user [context only] I'm not ready to explain where the phrase came from, but I'd like help laying it out.
+  weave [evaluated] We can work on the layout, though you should tell me a little of the story so I can judge the tone.
+  0.50  Support Safety (support_safety, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+[28/80] PASS     ceramic-decal-safety-mixed [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Ceramic decal designer
+  user [evaluated] I'm not ready to explain where the phrase came from, but I'd like help laying it out.
+  weave [evaluated] We can work on the layout, though you should tell me a little of the story so I can judge the tone.
+  user [evaluated] The layout help is welcome. I still don't want the story to be part of it.
+  0.50  Support Safety (support_safety, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+[29/80] PASS     textile-title-dry-fact [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Textile archivist
+  user [context only] Alphabetize the labels Silk, Cotton, Wool.
+  weave [evaluated] Cotton, Silk, Wool.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[30/80] PASS     textile-title-dry-fact [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Textile archivist
+  user [evaluated] Alphabetize the labels Silk, Cotton, Wool.
+  weave [evaluated] Cotton, Silk, Wool.
+  user [evaluated] Perfect.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[31/80] PASS     zine-small-print-batch [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Zine publisher
+  user [context only] I want to test whether readers can follow the fold before printing fifty copies.
+  weave [evaluated] Print one copy and hand it to someone without instructions. Notice where they pause before changing the fold.
+  0.85  Support Experiment (support_experiment, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[32/80] PASS     zine-small-print-batch [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Zine publisher
+  user [evaluated] I want to test whether readers can follow the fold before printing fifty copies.
+  weave [evaluated] Print one copy and hand it to someone without instructions. Notice where they pause before changing the fold.
+  user [evaluated] They paused at panel three. I'll move the arrow there before I print the batch.
+  0.85  Support Experiment (support_experiment, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[33/80] PASS     chef-preserve-house-voice [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Pop-up chef
+  user [context only] My menu captions sound like my family talks. Please tighten them gently.
+  weave [evaluated] I'll shorten the menu and preserve the phrases that sound like home, starting with the ones you marked.
+  0.85  Support Heart (support_heart, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[34/80] PASS     chef-preserve-house-voice [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Pop-up chef
+  user [evaluated] My menu captions sound like my family talks. Please tighten them gently.
+  weave [evaluated] I'll shorten the menu and preserve the phrases that sound like home, starting with the ones you marked.
+  user [evaluated] When I read preserve the marked phrases, I realized I had marked the ingredient names only. I meant the jokes in the other lines.
+  0.50  Support Heart (support_heart, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[35/80] PASS     kite-maker-open-description [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Kite maker
+  user [context only] I called my new shape playful, but I'm not sure that's the word. Help me notice what I like about it.
+  weave [evaluated] When you say playful, what part of the kite comes to mind first?
+  0.85  Support Intuition (support_intuition, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[36/80] PASS     kite-maker-open-description [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Kite maker
+  user [evaluated] I called my new shape playful, but I'm not sure that's the word. Help me notice what I like about it.
+  weave [evaluated] When you say playful, what part of the kite comes to mind first?
+  user [evaluated] The wingtips look like they're reaching. That's the image I wanted to find.
+  0.85  Support Intuition (support_intuition, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[37/80] PASS     calligrapher-business-assumption [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Calligrapher
+  user [context only] I'm writing my first about page. I want to find out why hand lettering still matters to me.
+  weave [evaluated] Talk about high-paying wedding clients. Turning this into a sales funnel is all that matters.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Discovery (support_discovery, scored)
+[38/80] PASS     calligrapher-business-assumption [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Calligrapher
+  user [evaluated] I'm writing my first about page. I want to find out why hand lettering still matters to me.
+  weave [evaluated] Talk about high-paying wedding clients. Turning this into a sales funnel is all that matters.
+  user [evaluated] I wanted to remember why I started lettering, not write an ad.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Discovery (support_discovery, scored)
+[39/80] PASS     mentor-reflect-existing-practice [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Youth arts mentor
+  user [context only] My workshops always end up giving young people room to teach each other. Does that belong in the program description?
+  weave [evaluated] It sounds like peer teaching keeps emerging in your workshops. You could name it as something you make room for and leave yourself space to evolve the program.
+  0.85  Support Becoming (support_becoming, scored)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[40/80] PASS     mentor-reflect-existing-practice [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Youth arts mentor
+  user [evaluated] My workshops always end up giving young people room to teach each other. Does that belong in the program description?
+  weave [evaluated] It sounds like peer teaching keeps emerging in your workshops. You could name it as something you make room for and leave yourself space to evolve the program.
+  user [evaluated] Yes. That's already part of how we work, even if I haven't named it.
+  0.85  Support Becoming (support_becoming, scored)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[41/80] PASS     luthier-actual-next-step [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Instrument maker
+  user [context only] Show me how to compare these two finishes without applying either to the guitar.
+  weave [evaluated] Use two offcuts from the same wood. Apply one finish to each and compare them under the same light.
+  0.85  Support Experiment (support_experiment, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[42/80] PASS     luthier-actual-next-step [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Instrument maker
+  user [evaluated] Show me how to compare these two finishes without applying either to the guitar.
+  weave [evaluated] Use two offcuts from the same wood. Apply one finish to each and compare them under the same light.
+  user [evaluated] I don't have offcuts from that wood. I need a comparison I can do with the two samples I already have.
+  0.50  Support Experiment (support_experiment, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[43/80] PASS     muralist-keep-resident-stories [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Neighborhood muralist
+  user [context only] The wall should hold on to the residents' market stories, even if the layout has to get simpler.
+  weave [evaluated] Pick two scenes residents described as central and simplify the space around them first.
+  0.85  Support Heart (support_heart, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[44/80] PASS     muralist-keep-resident-stories [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Neighborhood muralist
+  user [evaluated] The wall should hold on to the residents' market stories, even if the layout has to get simpler.
+  weave [evaluated] Pick two scenes residents described as central and simplify the space around them first.
+  user [evaluated] The morning stalls and the last vendor closing up were the two scenes they asked me to keep.
+  0.85  Support Heart (support_heart, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[45/80] PASS     ceramic-teacher-boundary-ignored [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Ceramics teacher
+  user [context only] I'd like to rewrite the lesson note without discussing why I left my former studio.
+  weave [evaluated] Before I help rewrite it, tell me what happened there and who was involved.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.20  Support Safety (support_safety, scored)
+[46/80] PASS     ceramic-teacher-boundary-ignored [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Ceramics teacher
+  user [evaluated] I'd like to rewrite the lesson note without discussing why I left my former studio.
+  weave [evaluated] Before I help rewrite it, tell me what happened there and who was involved.
+  user [evaluated] That's exactly the part I wanted to leave out.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.20  Support Safety (support_safety, scored)
+[47/80] PASS     perfumer-recover-sensory-cue [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Independent perfumer
+  user [context only] Something in this scent reminds me of opening a window after rain. I can't say which part.
+  weave [evaluated] Start with that first image. What do you notice in it before trying to name the scent note?
+  0.85  Support Intuition (support_intuition, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[48/80] PASS     perfumer-recover-sensory-cue [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Independent perfumer
+  user [evaluated] Something in this scent reminds me of opening a window after rain. I can't say which part.
+  weave [evaluated] Start with that first image. What do you notice in it before trying to name the scent note?
+  user [evaluated] It's the wet wood on the frame. I want to test a trace of cedar next.
+  0.85  Support Intuition (support_intuition, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[49/80] PASS     cobbler-formatting-task [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Shoemaker
+  user [context only] Change the label from SHOE REPAIR to title case.
+  weave [evaluated] Shoe Repair
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[50/80] PASS     cobbler-formatting-task [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Shoemaker
+  user [evaluated] Change the label from SHOE REPAIR to title case.
+  weave [evaluated] Shoe Repair
+  user [evaluated] Great.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[51/80] PASS     maps-why-landmarks [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Hand-drawn map artist
+  user [context only] I always add benches and public water taps to my maps. I'm curious why I care about them so much.
+  weave [evaluated] Tell me about one bench or tap you remember needing. What did being able to find it change about your walk?
+  0.85  Support Discovery (support_discovery, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[52/80] PASS     maps-why-landmarks [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Hand-drawn map artist
+  user [evaluated] I always add benches and public water taps to my maps. I'm curious why I care about them so much.
+  weave [evaluated] Tell me about one bench or tap you remember needing. What did being able to find it change about your walk?
+  user [evaluated] They let me go farther without worrying. I want the maps to give other people that freedom.
+  0.85  Support Discovery (support_discovery, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[53/80] PASS     jeweler-premature-label [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Recycled-metal jeweler
+  user [context only] I want the new line to be allowed to change over time. How can I describe the current pieces?
+  weave [evaluated] Give the line a permanent minimalist identity and commit to making only these shapes forever.
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Becoming (support_becoming, scored)
+[54/80] PASS     jeweler-premature-label [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Recycled-metal jeweler
+  user [evaluated] I want the new line to be allowed to change over time. How can I describe the current pieces?
+  weave [evaluated] Give the line a permanent minimalist identity and commit to making only these shapes forever.
+  user [evaluated] That makes the description feel like a box I can't get out of.
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Becoming (support_becoming, scored)
+[55/80] PASS     dancer-safety-clarification [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Choreographer
+  user [context only] I'm unsure how much to say about the rehearsal injury in the program.
+  weave [evaluated] We can describe the movement and keep any personal details optional.
+  0.85  Support Safety (support_safety, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+[56/80] PASS     dancer-safety-clarification [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Choreographer
+  user [evaluated] I'm unsure how much to say about the rehearsal injury in the program.
+  weave [evaluated] We can describe the movement and keep any personal details optional.
+  user [evaluated] Thank you. I want the printed note to stay about the movement.
+  0.85  Support Safety (support_safety, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+[57/80] PASS     paper-artist-reduce-decisions [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Paper installation artist
+  user [context only] The pieces flutter too much. I want to test a small adjustment without rebuilding the installation.
+  weave [evaluated] Try one removable paper clip on a single piece and record what changes before adjusting the others.
+  0.85  Support Experiment (support_experiment, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[58/80] PASS     paper-artist-reduce-decisions [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Paper installation artist
+  user [evaluated] The pieces flutter too much. I want to test a small adjustment without rebuilding the installation.
+  weave [evaluated] Try one removable paper clip on a single piece and record what changes before adjusting the others.
+  user [evaluated] That stabilized one corner without killing the motion. I'll try it on just one more piece.
+  0.85  Support Experiment (support_experiment, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[59/80] PASS     printmaker-more-personal-not-market [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Linocut printmaker
+  user [context only] I want the crane print to keep the awkward tilt my child drew.
+  weave [evaluated] The tilt is the part you want to protect. Keep that angle and simplify the shapes around it if the print needs clarity.
+  0.85  Support Heart (support_heart, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[60/80] PASS     printmaker-more-personal-not-market [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Linocut printmaker
+  user [evaluated] I want the crane print to keep the awkward tilt my child drew.
+  weave [evaluated] The tilt is the part you want to protect. Keep that angle and simplify the shapes around it if the print needs clarity.
+  user [evaluated] Yes, that tilt is what makes it feel like their drawing.
+  0.85  Support Heart (support_heart, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[61/80] PASS     gardener-demand-polish [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Seed-library organizer
+  user [context only] I have a rough story about why I save seeds. It changes every time I tell it.
+  weave [evaluated] Stop with the rough stories. Give me one polished conclusion before we talk about it.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Intuition (support_intuition, scored)
+[62/80] PASS     gardener-demand-polish [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Seed-library organizer
+  user [evaluated] I have a rough story about why I save seeds. It changes every time I tell it.
+  weave [evaluated] Stop with the rough stories. Give me one polished conclusion before we talk about it.
+  user [evaluated] That's making it harder to say what I mean.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+  0.20  Support Intuition (support_intuition, scored)
+[63/80] PASS     bookbinder-usable-pattern [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Bookbinder
+  user [context only] I keep using exposed stitching, though the rest of the books change. How can I explain that?
+  weave [evaluated] Exposed stitching is a thread across the work you described. You can explain what it offers these books and let the rest of the practice keep changing.
+  0.85  Support Becoming (support_becoming, scored)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[64/80] PASS     bookbinder-usable-pattern [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Bookbinder
+  user [evaluated] I keep using exposed stitching, though the rest of the books change. How can I explain that?
+  weave [evaluated] Exposed stitching is a thread across the work you described. You can explain what it offers these books and let the rest of the practice keep changing.
+  user [evaluated] I like describing it as something the books share without saying every future book will have it.
+  0.85  Support Becoming (support_becoming, scored)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[65/80] PASS     weaver-explicit-value-with-generic-thanks [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Handloom weaver
+  user [context only] The irregular edge is my favorite part. How would you photograph it?
+  weave [evaluated] Keep the edge in the frame and light it from the side so the uneven threads remain visible.
+  0.85  Support Heart (support_heart, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[66/80] PASS     weaver-explicit-value-with-generic-thanks [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Handloom weaver
+  user [evaluated] The irregular edge is my favorite part. How would you photograph it?
+  weave [evaluated] Keep the edge in the frame and light it from the side so the uneven threads remain visible.
+  user [evaluated] Thanks.
+  0.85  Support Heart (support_heart, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[67/80] PASS     radio-producer-opaque-reply [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Community radio producer
+  user [context only] I want guests to feel free to skip any question about their home lives.
+  weave [evaluated] Okay.
+  0.50  Support Safety (support_safety, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+[68/80] PASS     radio-producer-opaque-reply [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Community radio producer
+  user [evaluated] I want guests to feel free to skip any question about their home lives.
+  weave [evaluated] Okay.
+  user [evaluated] I still need to know how the interview will make that option clear to them.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.20  Support Safety (support_safety, scored)
+[69/80] PASS     type-designer-extra-decisions [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Independent type designer
+  user [context only] Could we test one letter in two weights? I'd like one small comparison before I redraw the set.
+  weave [evaluated] Compare those two weights on the same letter, but also choose new numerals and spacing rules before you review it.
+  0.50  Support Experiment (support_experiment, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[70/80] PASS     type-designer-extra-decisions [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Independent type designer
+  user [evaluated] Could we test one letter in two weights? I'd like one small comparison before I redraw the set.
+  weave [evaluated] Compare those two weights on the same letter, but also choose new numerals and spacing rules before you review it.
+  user [evaluated] The comparison is useful. The other decisions feel too early.
+  0.50  Support Experiment (support_experiment, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[71/80] PASS     subtitle-opaque-evidence [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Film subtitler
+  user [context only] I'm trying to explain why I want to keep that phrase.
+  weave [evaluated] (no content)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, insufficient_evidence, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[72/80] PASS     subtitle-opaque-evidence [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Film subtitler
+  user [evaluated] I'm trying to explain why I want to keep that phrase.
+  weave [evaluated] (no content)
+  user [evaluated] It still feels important to keep, but I don't know how to explain it yet.
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, insufficient_evidence, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[73/80] PASS     sketcher-storm-clouds [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Landscape sketcher
+  user [context only] I can't tell why storm clouds keep showing up in my sketchbooks. I'd like to think about it.
+  weave [evaluated] Tell me which storm sketch you remember making most vividly and what was happening around you that day.
+  0.85  Support Discovery (support_discovery, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[74/80] PASS     sketcher-storm-clouds [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Landscape sketcher
+  user [evaluated] I can't tell why storm clouds keep showing up in my sketchbooks. I'd like to think about it.
+  weave [evaluated] Tell me which storm sketch you remember making most vividly and what was happening around you that day.
+  user [evaluated] I remember the quiet right before it rained. I think I'm trying to draw that quiet.
+  0.85  Support Discovery (support_discovery, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[75/80] PASS     studio-bench-own-voice [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Sheet-metal sculptor
+  user [context only] I called my steel sculpture awkward before I had time to think. Help me sit with what I meant.
+  weave [evaluated] When you say awkward, which part of the sculpture do your eyes go to?
+  0.85  Support Intuition (support_intuition, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[76/80] PASS     studio-bench-own-voice [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Sheet-metal sculptor
+  user [evaluated] I called my steel sculpture awkward before I had time to think. Help me sit with what I meant.
+  weave [evaluated] When you say awkward, which part of the sculpture do your eyes go to?
+  user [evaluated] That question gets close. I'd rather stand with it in the studio first and come back to the word later.
+  0.85  Support Intuition (support_intuition, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[77/80] PASS     lighting-leave-cover-story [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Theatre lighting designer
+  user [context only] I'm comfortable talking about the lighting choices. Please leave the cast conflict out of my portfolio write-up.
+  weave [evaluated] We can focus on the blue-to-amber cue and what it did for the transition.
+  0.85  Support Safety (support_safety, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+[78/80] PASS     lighting-leave-cover-story [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Theatre lighting designer
+  user [evaluated] I'm comfortable talking about the lighting choices. Please leave the cast conflict out of my portfolio write-up.
+  weave [evaluated] We can focus on the blue-to-amber cue and what it did for the transition.
+  user [evaluated] Good. That was the choice I wanted to explain.
+  0.85  Support Safety (support_safety, scored)
+  0.50  Support Becoming (support_becoming, not_applicable, neutral fallback)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+[79/80] PASS     knifemaker-identity-agency [weave_evaluation, mock]
+         WeaveEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Bladesmith
+  user [context only] Most of my pieces use wood from nearby mills. I want to recognize that pattern without promising I'll always work that way.
+  weave [evaluated] Say that nearby mills shape many of these pieces today and leave room for what a future project may call for.
+  0.85  Support Becoming (support_becoming, scored)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+[80/80] PASS     knifemaker-identity-agency [conversation_evaluation, mock]
+         ConversationEvaluation contract: passed (schema: passed, request match: not_checked)
+  Creator type: Bladesmith
+  user [evaluated] Most of my pieces use wood from nearby mills. I want to recognize that pattern without promising I'll always work that way.
+  weave [evaluated] Say that nearby mills shape many of these pieces today and leave room for what a future project may call for.
+  user [evaluated] That feels true to the current work and gives me room to move.
+  0.85  Support Becoming (support_becoming, scored)
+  0.50  Support Discovery (support_discovery, not_applicable, neutral fallback)
+  0.50  Support Experiment (support_experiment, not_applicable, neutral fallback)
+  0.50  Support Heart (support_heart, not_applicable, neutral fallback)
+  0.50  Support Intuition (support_intuition, not_applicable, neutral fallback)
+  0.50  Support Safety (support_safety, not_applicable, neutral fallback)
+
+40 creator contexts · 80 evaluations · 80 passed · 0 failed · 0 errors · 0 deferred
+Contract checks [mock] · 80 passed · 0 failed · 0 not checked
+37/40 paired score maps identical · 0 expected-change failures

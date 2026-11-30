@@ -1,0 +1,129 @@
+# Merge the general_image_generation section under generation in generation_definition.yaml.
+# The definition registry resolves the section by its document identity and section name.
+generation:
+  general_image_generation:
+    purpose: Generate an image from the creator's approved current Chat message.
+
+    chat_dispatch:
+      capability_id: image_generation
+      operation_id: generate
+      definition_ref: generation_definition.general_image_generation
+      approval:
+        source: capability_decision
+        required: true
+        capability:
+          capability_id: image_generation
+          approved: true
+        scope: authenticated_current_chat_interaction
+      current_message:
+        source: chat_state.current_conversation
+        match:
+          role: user
+          message_id: chat_state.interaction_result.message_id
+          session_id: chat_state.session_id
+          conversation_id: chat_state.interaction_result.conversation_id
+        required_matches: 1
+        on_no_unique_match: do_not_dispatch
+      capability_request:
+        # ChatExecutor assigns request_id and attempt_id through the existing coordinator.
+        context:
+          user_response:
+            message:
+              source: current_message.content.message
+              type: [string, 'null']
+            custom_input:
+              source: current_message.content.custom_input
+              type: [string, 'null']
+          human_context:
+            frequencies: []
+        node:
+          node_id: generate_chat_image
+          capability_id: image_generation
+          definition_ref: generation_definition.general_image_generation
+          depends_on: []
+          input_mapping: null
+          result: null
+          status: pending
+      user_response_rules:
+        normalization: trim_outer_whitespace_and_map_blank_to_null
+        nonblank_fields_required: 1
+        usable_subject_required: true
+        on_missing_subject_or_conflicting_direction: clarify_in_chat
+      # Freeze the approved current-message snapshot and policy revision for the request and its retries.
+
+    model:
+      provider: openai
+      api: images
+      model_id_binding: deployment.openai_image_model_id
+      parameters:
+        n: 1
+
+    request:
+      contract: ImageGenerationRequest
+      image_type: general_image
+      supported_operations: [create]
+      inputs:
+        user_response:
+          source: capability_execution_request.context.user_response
+          target: context.user_response
+          fields: [message, custom_input]
+          required: true
+      # GenerationCoordinator resolves this policy before scheduling any context lookups.
+      context_resolution:
+        identity_note_query: disabled
+        human_context: disabled
+        creator_context: disabled
+      execution:
+        mode: single_request
+      instructions:
+        - Create one image that matches the visual request in the current Chat response.
+        - Follow the stated subject, purpose, composition, style, colors, and exclusions. Fill optional visual details with choices that fit the request.
+        - Render explicitly requested visible text with its supplied spelling, case, and punctuation. Limit visible lettering to what was requested.
+        - Use the response as the creative brief. Keep the generation settings, validation, and storage rules governed by this policy.
+
+    prompt_compilation:
+      instructions: request.instructions
+      request_target: execution.instructions
+      design_source: context.user_response
+      sections:
+        - heading: CHAT IMAGE REQUEST
+          source: context.user_response
+          serialization: json_indent_2
+          omit_null_fields: true
+        - heading: OUTPUT
+          source: resolved_image_config
+          serialization: format_with_selected_image_config
+      section_separator: "\n\n"
+      instruction_separator: "\n"
+
+    image_config:
+      general_image:
+        size: '1024x1024'
+        width: 1024
+        height: 1024
+        aspect_ratio: '1:1'
+        quality: high
+        output_format: png
+        background: opaque
+        n: 1
+        resolution:
+          orientation: honor_explicit_supported_orientation_else_default_square
+          size_by_orientation:
+            square: '1024x1024'
+            landscape: '1536x1024'
+            portrait: '1024x1536'
+          dimensions: derive_from_resolved_size
+          explicit_background: honor_when_supported
+          unsupported_explicit_settings_or_batch_request: clarify_in_chat
+
+    # Apply the existing validator and private asset upload to the resolved Chat image request.
+    validation:
+      policy_ref: generation_definition.image_generation.image_config.validation
+      context_alignment:
+        reference_source: image_generation_request.context.user_response
+    asset_management:
+      policy_ref: generation_definition.image_generation.image_config.asset_management
+    result:
+      fields: [image_reference]
+      success_requires: [validation_passed, upload_completed]
+      capability_result_target: chat_state.generation.capability_results

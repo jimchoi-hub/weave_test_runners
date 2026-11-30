@@ -1,0 +1,35 @@
+chat_capability_list:
+  identity:
+    id: chat_capability_list
+    version: '1.0'
+    category: operation
+  capabilities:
+    - capability_id: image_generation
+      operation_id: generate
+      definition_ref: generation_definition.general_image_generation
+      description: Create new image artwork from a usable brief.
+      request_text:
+        argument_key: brief
+        required: true
+      required_context: []
+      match: The user asks for a new visual and supplies its subject or concept. Preserve stated use, style, composition, exclusions, and exact text to render.
+
+    - capability_id: image_generation
+      operation_id: regenerate
+      definition_ref: generation_definition.image_regeneration
+      description: Generate another version from an eligible prior image-generation brief.
+      request_text:
+        argument_key: variation_guidance
+        required: false
+      required_context: [referenced_image_generation]
+      match: The user asks to rerun or vary a specific generated result resolved by the runtime. Return only newly requested variation guidance, or null for a plain rerun.
+
+    - capability_id: image_search
+      operation_id: image_search
+      definition_ref: image_search_policy.relevant_image_search
+      description: Find existing images or visual references for a stated subject.
+      request_text:
+        argument_key: query
+        required: true
+      required_context: []
+      match: The user asks to find existing visuals, examples, or references. Preserve visual preferences and source constraints in the query when stated.

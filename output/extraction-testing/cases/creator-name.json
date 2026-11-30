@@ -1,0 +1,37 @@
+{
+  "interaction_result": {
+    "user_id": "user_mock_creator",
+    "session_id": "session_mock_profile",
+    "conversation_id": "conversation_mock_profile",
+    "message_id": "message_mock_name",
+    "user_input": {
+      "conversation_id": "conversation_mock_profile",
+      "message_id": "message_mock_name",
+      "message": null,
+      "text_input": "  Taller Ñandú  ",
+      "options": null,
+      "action": "continue_with_name",
+      "custom_input": null
+    },
+    "timestamp": "2026-11-25T20:29:00Z"
+  },
+  "target_data": {
+    "stage_id": "business_or_project_name",
+    "definition": {"id": "creator_profile_interview", "version": 1},
+    "targets": [
+      {
+        "target_id": "creator_name",
+        "description": "The creator's current business or project name, including a working name.",
+        "required": false,
+        "skippable": true,
+        "schema": {"enum": null},
+        "extraction": {"mode": "direct", "sources": ["text_input"]}
+      }
+    ]
+  },
+  "stage_actions": {
+    "collect_actions": ["continue_with_name"],
+    "skip_targets_by_action": {"skip": ["creator_name"]}
+  },
+  "mock_response": {"values": {"creator_name": "Taller Ñandú"}}
+}

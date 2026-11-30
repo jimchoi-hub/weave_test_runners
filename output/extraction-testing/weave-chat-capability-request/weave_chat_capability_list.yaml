@@ -1,0 +1,18 @@
+weave_chat_capability_list:
+  identity:
+    id: weave_chat_capability_list
+    version: '1.0'
+    category: operation
+  capabilities:
+    - capability_id: image_search
+      operation_id: image_search
+      definition_ref: image_search_policy.relevant_image_search
+      request_text:
+        argument_key: query
+        required: true
+      required_context: []
+      match: >-
+        Choose when the creator asks for existing images or when examples would
+        materially help answer a visual question. Require a concrete subject
+        grounded in the message or a verified reference. Preserve stated visual
+        preferences and source constraints. Honor requests for a text-only answer.

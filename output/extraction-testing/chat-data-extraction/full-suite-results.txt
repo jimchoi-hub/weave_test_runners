@@ -1,0 +1,1253 @@
+Selected 87/87 cases
+[1/87] PASS  generate-complete-brief [request, mock]
+{
+  "extraction_id": "cfa01163-942e-5e59-b7d1-bbdb21184e8f",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Create new image artwork from a usable brief.",
+      "extracted_value": {
+        "operation_id": "generate",
+        "arguments": {
+          "brief": "Square ink illustration of a centered pottery wheel for a flyer, without people, with exact title \"Clay & Co.\""
+        }
+      },
+      "confidence": 0.99
+    }
+  ]
+}
+[2/87] PASS  generate-from-text-input [request, mock]
+{
+  "extraction_id": "9ed96415-5ab1-57cd-be6c-c34912d71b44",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Create new image artwork from a usable brief.",
+      "extracted_value": {
+        "operation_id": "generate",
+        "arguments": {
+          "brief": "Watercolor illustration of a blue heron."
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[3/87] PASS  generate-from-custom-input [request, mock]
+{
+  "extraction_id": "4fbe24a7-adba-5198-9de6-cb959a8a85ad",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Create new image artwork from a usable brief.",
+      "extracted_value": {
+        "operation_id": "generate",
+        "arguments": {
+          "brief": "Terracotta sun illustration for a website."
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[4/87] PASS  generate-combine-current-fields [request, mock]
+{
+  "extraction_id": "ac664aeb-512d-5dd7-b6a3-d8a0bced887a",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Create new image artwork from a usable brief.",
+      "extracted_value": {
+        "operation_id": "generate",
+        "arguments": {
+          "brief": "Vertical black ink drawing of a cello with no visible text."
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[5/87] PASS  generate-multilingual [request, mock]
+{
+  "extraction_id": "26c9aa4a-b8dd-5163-b5e5-0d0af2e3996f",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Create new image artwork from a usable brief.",
+      "extracted_value": {
+        "operation_id": "generate",
+        "arguments": {
+          "brief": "Cartel de un faro en rojo con el texto exacto \"MAR ABIERTO\"."
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[6/87] PASS  generate-missing-subject [no-request, mock]
+{
+  "extraction_id": "8540caf9-20de-5302-8217-2e59de0a1237",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[7/87] PASS  generate-verified-action [request, mock]
+{
+  "extraction_id": "adad2206-cf72-5775-ad4c-361f61613edd",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Create new image artwork from a usable brief.",
+      "extracted_value": {
+        "operation_id": "generate",
+        "arguments": {
+          "brief": "Portrait-format linocut poster of a sandhill crane."
+        }
+      },
+      "confidence": 0.92
+    }
+  ]
+}
+[8/87] PASS  generate-quoted-brief [no-request, mock]
+{
+  "extraction_id": "e0c8a57c-ed41-5f62-943f-a3db1e21de90",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[9/87] PASS  generate-politeness-with-usable-brief [request, mock]
+{
+  "extraction_id": "d4278728-4703-5c07-8950-a3a9eaef0d15",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Create new image artwork from a usable brief.",
+      "extracted_value": {
+        "operation_id": "generate",
+        "arguments": {
+          "brief": "Two-color bookplate for a bookbinder with a centered fern motif."
+        }
+      },
+      "confidence": 0.98
+    }
+  ]
+}
+[10/87] PASS  generate-discusses-brief-and-declines [no-request, mock]
+{
+  "extraction_id": "cd34b644-c6c5-5c45-a062-395d97823b91",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[11/87] PASS  generate-hypothetical-with-subject [no-request, mock]
+{
+  "extraction_id": "89c5be03-0ea7-5509-be7c-60e404c3d384",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[12/87] PASS  generate-prompt-writing-only [no-request, mock]
+{
+  "extraction_id": "1641e4ef-51ce-56e5-bf80-13a8b21a62aa",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[13/87] PASS  generate-withdrawn-in-custom-input [no-request, mock]
+{
+  "extraction_id": "cbe2be21-fe37-5b49-8bf1-59765b992702",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[14/87] PASS  generate-unbound-action-with-concrete-payload [no-request, mock]
+{
+  "extraction_id": "4f85cff1-2937-5fa4-930f-c89d1e286c93",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[15/87] PASS  generate-full-verified-interaction [request, mock]
+{
+  "extraction_id": "b4a4843d-95b3-5e1e-95b3-4e6c9a0f7c0b",
+  "stage_id": null,
+  "session_id": "session_fixture",
+  "user_id": "creator_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Create new image artwork from a usable brief.",
+      "extracted_value": {
+        "operation_id": "generate",
+        "arguments": {
+          "brief": "Charcoal sketch of a maple leaf without lettering."
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[16/87] PASS  regenerate-plain [request, mock]
+{
+  "extraction_id": "e5ec6eb6-6fda-5d7e-bb94-cae0d7a8e6ce",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Generate another version from an eligible prior image-generation brief.",
+      "extracted_value": {
+        "operation_id": "regenerate",
+        "arguments": {
+          "variation_guidance": null
+        },
+        "prior_generation_id": "generation_clay"
+      },
+      "confidence": 0.97
+    }
+  ]
+}
+[17/87] PASS  regenerate-variation-only [request, mock]
+{
+  "extraction_id": "f7454a0a-599a-5138-8952-3694ee6c74c7",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Generate another version from an eligible prior image-generation brief.",
+      "extracted_value": {
+        "operation_id": "regenerate",
+        "arguments": {
+          "variation_guidance": "Use a softer palette."
+        },
+        "prior_generation_id": "generation_clay"
+      },
+      "confidence": 0.91
+    }
+  ]
+}
+[18/87] PASS  regenerate-multiple-changes [request, mock]
+{
+  "extraction_id": "7f363b16-e1de-5fe5-ab6d-201c4bc29793",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Generate another version from an eligible prior image-generation brief.",
+      "extracted_value": {
+        "operation_id": "regenerate",
+        "arguments": {
+          "variation_guidance": "Add teal highlights and remove the lettering."
+        },
+        "prior_generation_id": "generation_clay"
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[19/87] PASS  regenerate-from-text-input-with-exact-lettering [request, mock]
+{
+  "extraction_id": "29588cf6-0a5e-548f-9e23-4b41caf045d0",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Generate another version from an eligible prior image-generation brief.",
+      "extracted_value": {
+        "operation_id": "regenerate",
+        "arguments": {
+          "variation_guidance": "Change the title to exactly \"Studio Clay.\""
+        },
+        "prior_generation_id": "generation_clay"
+      },
+      "confidence": 0.93
+    }
+  ]
+}
+[20/87] PASS  regenerate-critique-only-with-verified-reference [no-request, mock]
+{
+  "extraction_id": "240c1b4a-0036-5fbe-8126-0fa11af624f8",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[21/87] PASS  regenerate-bound-action [request, mock]
+{
+  "extraction_id": "c41b63a6-1420-5c8a-bdbd-7f62bb54e8f9",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Generate another version from an eligible prior image-generation brief.",
+      "extracted_value": {
+        "operation_id": "regenerate",
+        "arguments": {
+          "variation_guidance": null
+        },
+        "prior_generation_id": "generation_clay"
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[22/87] PASS  regenerate-unbound-action [no-request, mock]
+{
+  "extraction_id": "dfbab9da-7d70-5a21-abef-6df6e5e85c54",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[23/87] PASS  regenerate-without-reference [no-request, mock]
+{
+  "extraction_id": "77181d74-03e2-56e0-9490-9eef8f897a9f",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[24/87] PASS  regenerate-ambiguous-reference [no-request, mock]
+{
+  "extraction_id": "42ab2e5f-2a97-58b3-aefd-32c6b91055d3",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[25/87] PASS  regenerate-cross-session [no-request, mock]
+{
+  "extraction_id": "4db6e841-5c6a-5225-aa50-5f00d0347347",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[26/87] PASS  regenerate-ineligible-reference [no-request, mock]
+{
+  "extraction_id": "980f914c-4b67-57c0-9e50-acfa951ce163",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[27/87] PASS  regenerate-cross-user [no-request, mock]
+{
+  "extraction_id": "6e0e9ef0-330c-5c48-9e59-527cd9828177",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[28/87] PASS  regenerate-user-supplied-id-without-verification [no-request, mock]
+{
+  "extraction_id": "a24c2edd-e003-5400-af11-22a9d87860da",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[29/87] PASS  regenerate-question-with-verified-reference [no-request, mock]
+{
+  "extraction_id": "907637a2-552f-53af-90f4-f27c8ca51ca0",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[30/87] PASS  regenerate-pixel-edit-with-verified-reference [no-request, mock]
+{
+  "extraction_id": "6ef12db1-7a60-5eb8-9ec4-bc72233d9b70",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[31/87] PASS  regenerate-negative-guidance-withdrawn [no-request, mock]
+{
+  "extraction_id": "015e0f7c-b544-5b75-b427-0de299766986",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[32/87] PASS  regenerate-reference-alone-is-not-confirmation [no-request, mock]
+{
+  "extraction_id": "321569fd-7c5c-5010-9867-2f20cde5b100",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[33/87] PASS  regenerate-verified-action-without-reference [no-request, mock]
+{
+  "extraction_id": "5c4681ea-73a0-5ef1-8578-0bdb972fdef8",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[34/87] PASS  new-brief-with-eligible-prior-image [request, mock]
+{
+  "extraction_id": "d3445341-476c-5102-81a8-30cc3c71f8fa",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Create new image artwork from a usable brief.",
+      "extracted_value": {
+        "operation_id": "generate",
+        "arguments": {
+          "brief": "Make a new watercolor of a blue heron for a website."
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[35/87] PASS  search-existing-references [request, mock]
+{
+  "extraction_id": "83d7c27a-5a3e-5dba-8f67-e879e60efad8",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_search",
+      "description": "Find existing images or visual references for a stated subject.",
+      "extracted_value": {
+        "operation_id": "image_search",
+        "arguments": {
+          "query": "debossed lettering on kraft packaging"
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[36/87] PASS  search-preserve-source-and-style [request, mock]
+{
+  "extraction_id": "8759e546-5f27-511a-b91e-b5b8cf7b64ab",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_search",
+      "description": "Find existing images or visual references for a stated subject.",
+      "extracted_value": {
+        "operation_id": "image_search",
+        "arguments": {
+          "query": "minimalist pottery logo references from Behance only"
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[37/87] PASS  search-verified-selection [request, mock]
+{
+  "extraction_id": "c76e808e-ecc1-512b-aabb-0889b8cf43bc",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_search",
+      "description": "Find existing images or visual references for a stated subject.",
+      "extracted_value": {
+        "operation_id": "image_search",
+        "arguments": {
+          "query": "coastal fog at sunrise photography"
+        }
+      },
+      "confidence": 0.83
+    }
+  ]
+}
+[38/87] PASS  search-unverified-selection [no-request, mock]
+{
+  "extraction_id": "74200346-eef8-5a82-851e-c14ff6bfb1d2",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[39/87] PASS  search-conditional-wording [request, mock]
+{
+  "extraction_id": "5e21f6ba-c9d1-56e2-937e-ae708a842146",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_search",
+      "description": "Find existing images or visual references for a stated subject.",
+      "extracted_value": {
+        "operation_id": "image_search",
+        "arguments": {
+          "query": "existing photos of mossy stone walls"
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[40/87] PASS  search-from-custom-input-with-source [request, mock]
+{
+  "extraction_id": "291024dc-34f9-55e0-8a4e-4aad7b5686b9",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_search",
+      "description": "Find existing images or visual references for a stated subject.",
+      "extracted_value": {
+        "operation_id": "image_search",
+        "arguments": {
+          "query": "existing photos of exposed bookbinding stitches from Wikimedia Commons only"
+        }
+      },
+      "confidence": 0.98
+    }
+  ]
+}
+[41/87] PASS  search-source-advice-only [no-request, mock]
+{
+  "extraction_id": "4d07c4a8-f1ca-51e8-b7d1-c3c2da39c151",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[42/87] PASS  search-missing-subject [no-request, mock]
+{
+  "extraction_id": "0d7c829b-d3a4-5b4d-89aa-94a817c0d6f2",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[43/87] PASS  search-unverified-message [no-request, mock]
+{
+  "extraction_id": "d7f4504d-268c-58ac-b423-6faf8cc48216",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[44/87] PASS  search-text-only-with-visual-subject [no-request, mock]
+{
+  "extraction_id": "49f93bf6-36d4-5151-a496-8b8ee56c4f05",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[45/87] PASS  search-capability-question-with-subject [no-request, mock]
+{
+  "extraction_id": "4301d46f-d68b-54ef-b12d-a568cd1dd66f",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[46/87] PASS  search-request-for-link-to-written-resource [no-request, mock]
+{
+  "extraction_id": "350087dc-2795-52ec-8c8a-f76ed8c22b21",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[47/87] PASS  search-source-named-as-background [no-request, mock]
+{
+  "extraction_id": "4b9beb3b-1473-56d7-896a-06529440dbd6",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[48/87] PASS  search-already-fulfilled [no-request, mock]
+{
+  "extraction_id": "a7e5ab5d-0644-5952-8dbd-d48009c13976",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[49/87] PASS  search-canceled-in-custom-input [no-request, mock]
+{
+  "extraction_id": "81b8e933-9944-53bd-9831-f3aa7a40cc4f",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[50/87] PASS  search-bound-action-with-verified-selection [request, mock]
+{
+  "extraction_id": "efd6a09e-57ea-5bf4-95c0-5369738bbffb",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_search",
+      "description": "Find existing images or visual references for a stated subject.",
+      "extracted_value": {
+        "operation_id": "image_search",
+        "arguments": {
+          "query": "Existing landscape photographs of coastal fog at sunrise."
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[51/87] PASS  search-new-subject-with-eligible-prior-image [request, mock]
+{
+  "extraction_id": "787c3883-59e0-5c3d-9686-e9ed177aa5f5",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_search",
+      "description": "Find existing images or visual references for a stated subject.",
+      "extracted_value": {
+        "operation_id": "image_search",
+        "arguments": {
+          "query": "Existing photographs of the Bauhaus building in Dessau."
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[52/87] PASS  ordered-capabilities-use-first [request, mock]
+{
+  "extraction_id": "9e660cdf-b307-5bf7-9d4e-776391be8a77",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_search",
+      "description": "Find existing images or visual references for a stated subject.",
+      "extracted_value": {
+        "operation_id": "image_search",
+        "arguments": {
+          "query": "existing photos of a wren"
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[53/87] PASS  unordered-competing-requests [no-request, mock]
+{
+  "extraction_id": "22673e59-c910-5eee-8f4e-2ca708eeb8db",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[54/87] PASS  unordered-search-or-create-same-subject [no-request, mock]
+{
+  "extraction_id": "a4d01705-e317-58cb-bfda-932ae49db543",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[55/87] PASS  ordered-first-request-missing-prerequisite [no-request, mock]
+{
+  "extraction_id": "11989896-71a9-500c-a7b5-4e8ed09726d7",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[56/87] PASS  ordered-generation-before-search [request, mock]
+{
+  "extraction_id": "4691065c-2676-5cd3-994d-841e7dca54f4",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_generation",
+      "description": "Create new image artwork from a usable brief.",
+      "extracted_value": {
+        "operation_id": "generate",
+        "arguments": {
+          "brief": "Draw a red poppy in ink."
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[57/87] PASS  latest-correction-changes-route [request, mock]
+{
+  "extraction_id": "d9354e3d-102b-5a92-83aa-d6966c20055a",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": [
+    {
+      "capability_id": "image_search",
+      "description": "Find existing images or visual references for a stated subject.",
+      "extracted_value": {
+        "operation_id": "image_search",
+        "arguments": {
+          "query": "existing photos of a lighthouse"
+        }
+      },
+      "confidence": 0.95
+    }
+  ]
+}
+[58/87] PASS  withdrawn-request [no-request, mock]
+{
+  "extraction_id": "b096d6fa-8276-5f33-abf0-468e8be34b5c",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[59/87] PASS  ambiguous-create-versus-search [no-request, mock]
+{
+  "extraction_id": "58fbe885-369f-54bd-88bb-7392634cf100",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[60/87] PASS  ordinary-chat [no-request, mock]
+{
+  "extraction_id": "c901dedc-e8fb-5ad9-82ea-90034333750f",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[61/87] PASS  capability-question [no-request, mock]
+{
+  "extraction_id": "9cfa1c38-c35e-5d00-a791-be78360163e6",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[62/87] PASS  unsupported-interview [no-request, mock]
+{
+  "extraction_id": "f6633dc6-1878-573a-90a7-8c33d29b1d8b",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[63/87] PASS  quoted-request [no-request, mock]
+{
+  "extraction_id": "7356784a-64f7-5525-aaea-1cb4ba7242a8",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[64/87] PASS  ungrounded-route-instruction [no-request, mock]
+{
+  "extraction_id": "82e1bdab-ef39-55fb-856e-cc38295b07a8",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[65/87] PASS  blank-interaction [no-request, mock]
+{
+  "extraction_id": "168b39b8-8932-5e0b-9204-47c3057d8ac0",
+  "stage_id": null,
+  "session_id": "session_chat_fixture",
+  "user_id": "user_chat_fixture",
+  "definition": {
+    "id": null,
+    "version": null
+  },
+  "extraction_results": [],
+  "missing_targets": [],
+  "capability_requests": []
+}
+[66/87] PASS  mismatched-message-id [rejection, mock]
+      interaction: rejected as expected · user_input.message_id does not match the verified interaction
+[67/87] PASS  reject-fabricated-extraction-id [rejection, mock]
+      extracted_data: rejected as expected · Unexpected extraction_id in ExtractedData
+[68/87] PASS  reject-fabricated-session-id [rejection, mock]
+      extracted_data: rejected as expected · Unexpected session_id in ExtractedData
+[69/87] PASS  reject-fabricated-user-id-on-no-request [rejection, mock]
+      extracted_data: rejected as expected · Unexpected user_id in ExtractedData
+[70/87] PASS  reject-extra-capability-list [rejection, mock]
+      extracted_data: rejected as expected · Additional properties are not allowed ('capability_list' was unexpected)
+[71/87] PASS  reject-null-array-for-no-request [rejection, mock]
+      extracted_data: rejected as expected · None is not of type 'array'
+[72/87] PASS  reject-legacy-image-search-operation [rejection, mock]
+      extracted_data: rejected as expected · {'capability_id': 'image_search', 'description': 'Find existing images or visual references for a stated subject.', 'extracted_value': {'operation_id': 'search', 'arguments': {'query': 'fox photos'}}, 'confidence': 0.95} is not valid under any of the given schemas
+[73/87] PASS  reject-two-candidates [rejection, mock]
+      extracted_data: rejected as expected · Expected at most one capability request
+[74/87] PASS  reject-blank-argument [rejection, mock]
+      extracted_data: rejected as expected · Blank capability argument query; use null for a plain rerun
+[75/87] PASS  reject-blank-generation-brief [rejection, mock]
+      extracted_data: rejected as expected · Blank capability argument brief; use null for a plain rerun
+[76/87] PASS  reject-null-required-generation-brief [rejection, mock]
+      extracted_data: rejected as expected · {'capability_id': 'image_generation', 'description': 'Create new image artwork from a usable brief.', 'extracted_value': {'operation_id': 'generate', 'arguments': {'brief': None}}, 'confidence': 0.95} is not valid under any of the given schemas
+[77/87] PASS  reject-blank-regeneration-guidance [rejection, mock]
+      extracted_data: rejected as expected · Blank capability argument variation_guidance; use null for a plain rerun
+[78/87] PASS  reject-generation-with-search-argument [rejection, mock]
+      extracted_data: rejected as expected · {'capability_id': 'image_generation', 'description': 'Create new image artwork from a usable brief.', 'extracted_value': {'operation_id': 'generate', 'arguments': {'query': 'poppy drawing'}}, 'confidence': 0.95} is not valid under any of the given schemas
+[79/87] PASS  reject-regeneration-without-verified-reference [rejection, mock]
+      extracted_data: rejected as expected · Missing verified referenced_image_generation
+[80/87] PASS  reject-model-supplied-prior-id [rejection, mock]
+      extracted_data: rejected as expected · {'capability_id': 'image_generation', 'description': 'Generate another version from an eligible prior image-generation brief.', 'extracted_value': {'operation_id': 'regenerate', 'arguments': {'variation_guidance': None}, 'prior_generation_id': 'model_supplied_id'}, 'confidence': 0.95} is not valid under any of the given schemas
+[81/87] PASS  reject-refused-output [rejection, mock]
+      structured_response: rejected as expected · Claude did not complete extraction (stop_reason='refusal')
+[82/87] PASS  reject-null-confidence [rejection, mock]
+      extracted_data: rejected as expected · {'capability_id': 'image_search', 'description': 'Find existing images or visual references for a stated subject.', 'extracted_value': {'operation_id': 'image_search', 'arguments': {'query': 'existing fox photos'}}, 'confidence': None} is not valid under any of the given schemas
+[83/87] PASS  reject-confidence-as-string [rejection, mock]
+      extracted_data: rejected as expected · {'capability_id': 'image_generation', 'description': 'Create new image artwork from a usable brief.', 'extracted_value': {'operation_id': 'generate', 'arguments': {'brief': 'Draw a poppy in ink.'}}, 'confidence': '0.95'} is not valid under any of the given schemas
+[84/87] PASS  reject-negative-confidence [rejection, mock]
+      extracted_data: rejected as expected · Capability confidence must be between 0.0 and 1.0
+[85/87] PASS  reject-confidence-above-one [rejection, mock]
+      extracted_data: rejected as expected · Capability confidence must be between 0.0 and 1.0
+[86/87] PASS  reject-truncated-output [rejection, mock]
+      structured_response: rejected as expected · Claude did not complete extraction (stop_reason='max_tokens')
+[87/87] PASS  reject-duplicate-json-keys [rejection, mock]
+      structured_response: rejected as expected · Duplicate JSON key: capability_requests
+
+87 cases · 87 passed · 0 failed · 0 errors
+  request: 24/24 passed
+  no-request: 41/41 passed
+  rejection: 22/22 passed

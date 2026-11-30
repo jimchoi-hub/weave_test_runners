@@ -1,0 +1,27 @@
+{
+  "interaction_result": {
+    "user_id": "user_mock_creator",
+    "session_id": "session_mock_chat",
+    "conversation_id": "conversation_mock_chat",
+    "message_id": "message_mock_visual_examples",
+    "user_input": {
+      "conversation_id": "conversation_mock_chat",
+      "message_id": "message_mock_visual_examples",
+      "message": "What does debossed lettering look like on kraft packaging?",
+      "text_input": null,
+      "options": null,
+      "action": null,
+      "custom_input": null
+    },
+    "timestamp": "2026-11-25T20:31:00Z"
+  },
+  "message_verified": true,
+  "mock_response": {
+    "decision": {
+      "kind": "request_capability",
+      "capability_id": "image_search",
+      "operation_id": "search",
+      "request_text": "debossed lettering on kraft packaging"
+    }
+  }
+}

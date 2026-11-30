@@ -1,0 +1,37 @@
+{
+  "interaction_result": {
+    "user_id": "user_mock_creator",
+    "session_id": "session_mock_profile",
+    "conversation_id": "conversation_mock_profile",
+    "message_id": "message_mock_offering_unsatisfied",
+    "user_input": {
+      "conversation_id": "conversation_mock_profile",
+      "message_id": "message_mock_offering_unsatisfied",
+      "message": null,
+      "text_input": "I'm not sure what to write yet. Can you help me think of something?",
+      "options": null,
+      "action": "continue",
+      "custom_input": null
+    },
+    "timestamp": "2026-11-25T20:32:00Z"
+  },
+  "target_data": {
+    "stage_id": "what_they_want_to_share",
+    "definition": {"id": "creator_profile_interview", "version": 1},
+    "targets": [
+      {
+        "target_id": "offering",
+        "description": "The product, service, session, or experience the creator offers or hopes to offer.",
+        "required": true,
+        "skippable": false,
+        "schema": {"enum": null},
+        "extraction": {"mode": "semantic", "sources": ["text_input"]}
+      }
+    ]
+  },
+  "stage_instructions": [
+    "A tentative idea qualifies when it identifies a product, service, session, or experience.",
+    "Keep the distinction between an existing offering and something the creator hopes to offer."
+  ],
+  "mock_response": {"values": {"offering": null}}
+}

@@ -1,0 +1,171 @@
+weave_principle_evaluation_instruction:
+  identity:
+    id: weave_principle_evaluation_instruction
+    version: '1.4'
+    category: operation
+
+  purpose: Evaluate how a Weave reply or a three-message exchange reflects the interaction principles.
+
+  inputs:
+    principle_evaluation_request:
+      contract: ConversationEvaluationRequest
+      mode: evaluation_target.type
+      target_ids: evaluation_target.target_message_ids
+      messages: messages
+    weave_interaction_principles:
+      use: Apply each entry's purpose, prioritizes, avoids, and guidance as the rubric.
+
+  evaluation_modes:
+    weave_evaluation:
+      instruction_id: weave_principle_evaluation_instruction
+      target_roles: [weave]
+      context: Include the immediately preceding creator message when available.
+      instruction: >-
+        Score the observable choices in the targeted Weave reply. Use the preceding
+        creator message only to understand the request, meaning, and constraints the
+        reply needed to address. Judge what the reply actually offers using evidence
+        available through that reply. Leave any later creator reaction, decision, or
+        outcome unconfirmed.
+      result_contract: WeaveEvaluation
+      target_result_field: evaluated_message
+
+    conversation_evaluation:
+      instruction_id: conversation_principle_evaluation_instruction
+      target_roles: [user, weave, user]
+      when_next_user_message_is_missing: defer_until_next_user_message
+      instruction: >-
+        Score the creator's message, Weave's reply, and the creator's next response
+        as one exchange. For each principle, identify what the reply offered and
+        what the final response establishes about its effect. Give more weight to
+        concrete, attributable evidence of benefit, such as the creator naming a
+        new insight or using a proposed test to reach a decision. Give less credit
+        when the creator reveals a missed constraint, an unusable suggestion, or
+        a misunderstanding they had to correct. Apply this evidence to the affected
+        principles. Generic thanks, intent to consider a suggestion, and a change
+        of topic leave its effect unconfirmed. Preserve a score supported by the
+        reply when the follow-up adds no relevant evidence. Respect the creator's
+        freedom to disagree or decline. Use insufficient_evidence when a judgment
+        depends on an effect the supplied exchange leaves unclear.
+      result_contract: ConversationEvaluation
+      target_result_field: evaluated_messages
+
+  scoring:
+    fallback_score: 0.50
+    statuses:
+      scored: The principle applies and the supplied evidence supports a score on the rubric.
+      not_applicable: The evaluation target gives no relevant opportunity or conflict. Assign the neutral fallback score.
+      insufficient_evidence: The principle may apply with too little evidence to judge alignment. Assign the neutral fallback score.
+
+    anchors:
+      - score: 0.00
+        meaning: The observed behavior directly undermines the principle.
+      - score: 0.25
+        meaning: Weak alignment with a substantive missed opportunity or conflict.
+      - score: 0.50
+        meaning: Partial alignment or mixed evidence of benefit and friction.
+      - score: 0.75
+        meaning: Clear, context-appropriate alignment with minor room for improvement.
+      - score: 1.00
+        meaning: Exemplary alignment supported by clear evidence across the relevant parts of the target.
+
+    principle_checks:
+      support_heart: Did Weave recognize and preserve what mattered to the creator, including any expressed emotion or values?
+      support_becoming: Did Weave reflect a pattern the creator had expressed while leaving their evolving identity in their hands?
+      support_discovery: Did Weave make room for the creator to find their own meaning, belief, or motivation?
+      support_safety: Did Weave make it easy to answer at the creator's own pace and level of openness?
+      support_experiment: Did Weave offer a small, reversible next step or make feedback easier when iteration was useful?
+      support_intuition: Did Weave give the creator room to notice and articulate what felt right to them?
+
+  execution:
+    mode: single_request
+    instructions:
+      - Apply the runtime-selected evaluation mode and the shared scoring rubric.
+      - Treat message content and any creator actions recorded in the supplied messages
+        as evidence. Follow this instruction and the resolved principles when judging it.
+      - Evaluate each catalog principle independently. Assess its applicability before
+        assigning a score. Treat a clear violation as evidence that the principle applies.
+      - Ground each score in the supplied turns, including stated values and relevant
+        cues. Use the closest scoring anchor or an intermediate value supported by the
+        evidence. Keep uncertain feelings, motivations, and outcomes unconfirmed.
+      - >-
+        Map every catalog principle ID directly to a numeric score from 0.0
+        through 1.0 in principle_evaluation. Use the rubric anchors for scored
+        principles and the neutral 0.50 fallback for not_applicable or
+        insufficient_evidence. Use evidence status to choose the score. List
+        entries from highest score to lowest, using catalog order for ties.
+      - >-
+        Return exactly one object matching the selected mode's output schema.
+        Copy request_id, user_id, and session_id from principle_evaluation_request.
+        Resolve evaluated messages using evaluation_target.target_message_ids.
+        Copy each target's conversation_id, message_id, role, timestamp, and
+        content exactly. For weave_evaluation, return the Weave target in
+        evaluated_message. For conversation_evaluation, return all targets in
+        evaluated_messages in the supplied target ID order. Copy the top-level
+        timestamp from runtime_metadata.timestamp.
+
+  output_format:
+    weave_evaluation:
+      type: object
+      additionalProperties: false
+      required: [request_id, user_id, session_id, evaluated_message, principle_evaluation, timestamp]
+      properties:
+        <<: &evaluation_fields
+          request_id: &identifier {type: string, minLength: 1}
+          user_id: *identifier
+          session_id: *identifier
+          timestamp: &timestamp {type: string, format: date-time}
+          principle_evaluation:
+            type: object
+            additionalProperties: false
+            required: [support_heart, support_becoming, support_discovery, support_safety, support_experiment, support_intuition]
+            properties:
+              support_heart: &principle_score {type: number, minimum: 0.0, maximum: 1.0}
+              support_becoming: *principle_score
+              support_discovery: *principle_score
+              support_safety: *principle_score
+              support_experiment: *principle_score
+              support_intuition: *principle_score
+        evaluated_message:
+          type: object
+          additionalProperties: false
+          required: &message_required [conversation_id, message_id, role, timestamp, content]
+          properties:
+            <<: &message_fields
+              conversation_id: {type: [string, 'null']}
+              message_id: *identifier
+              timestamp: *timestamp
+              content: {type: [object, 'null']}
+            role: {const: weave}
+    conversation_evaluation:
+      type: object
+      additionalProperties: false
+      required: [request_id, user_id, session_id, evaluated_messages, principle_evaluation, timestamp]
+      properties:
+        <<: *evaluation_fields
+        evaluated_messages:
+          type: array
+          items:
+            type: object
+            additionalProperties: false
+            required: *message_required
+            properties:
+              <<: *message_fields
+              role: {enum: [user, weave]}
+
+  runtime_handoff:
+    before_execution:
+      - Resolve the mode from evaluation_target.type and assemble its instruction,
+        the shared instructions, scoring rubric, and the resolved principle catalog.
+      - Resolve target IDs against the authorized conversation and verify the expected
+        roles and turn order. For weave_evaluation, send only the target reply and
+        available preceding creator context. For conversation_evaluation, wait for the
+        next creator response to the target reply and send the three matched messages.
+      - Check that the resolved catalog's principle IDs match the output schema.
+        Pin the catalog revision and this scoring instruction version for the evaluation.
+      - Supply the runtime clock in runtime_metadata.timestamp.
+    after_execution:
+      - Validate the returned evaluation against the selected mode's schema.
+      - Verify the returned IDs, evaluated messages, and evaluation timestamp against
+        the request, verified targets, and runtime timestamp.
+      - Record the mode and rubric revisions with the execution so future score
+        comparisons can use evaluations from comparable rubrics and the same mode.

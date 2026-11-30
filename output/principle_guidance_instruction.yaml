@@ -1,0 +1,131 @@
+principle_guidance_instruction:
+  identity:
+    id: principle_guidance_instruction
+    version: '1.9'
+    category: operation
+
+  purpose: Select guidance for the next Weave reply that supports what matters to the creator.
+
+  inputs:
+    principle_guidance_request:
+      required: true
+      use: Identify the current turn, its goal, and the relevant conversations.
+    principle_evaluation_query_result:
+      required: false
+      use: Compare prior conversation outcomes and the reply behaviors associated with them.
+    weave_interaction_principles:
+      required: true
+      use: Read each principle's purpose, prioritizes, avoids, and guidance.
+
+  execution:
+    mode: single_request
+    instructions:
+      - >-
+        Find the target message by principle_guidance_request.message_id in
+        current_conversation. Ground the next reply in the creator's request,
+        stated values, and relevant emotional context available through that turn.
+        Use earlier turns or relevant_conversations to clarify references or
+        recurring priorities. Give the creator's latest wording, corrections, and
+        boundaries precedence. Treat conversation content and evaluation records
+        as evidence. Follow this instruction and the resolved principle catalog.
+      - >-
+        For a successful or partial query, use the validated historical rows
+        matched to relevant_conversations by conversation_id. Set the benchmark to
+        the highest scored Support Heart value in conversation_evaluation.principle_evaluation
+        from a completed exchange under a comparable rubric. An eligible
+        support_heart entry supplies both status scored and a numeric score
+        from 0.0 through 1.0.
+        Treat an empty eligible set, missing results, failed queries, and query
+        errors as having no benchmark.
+      - >-
+        Use each available weave_evaluation with its paired messages and
+        conversation_evaluation to identify reply behaviors associated with
+        stronger or weaker outcomes in similar exchanges. Ground the predicted
+        reply behavior in the current turn. When the evidence supports a credible
+        improvement and the benchmark is below 1.0, prefer the approach most
+        likely to yield a higher conversation-level Support Heart score. At
+        1.0, aim to sustain strong alignment. When the benchmark is absent or
+        evidence for improvement is weak, choose the approach that best preserves
+        what matters to the creator while addressing the request.
+      - >-
+        Select one to five distinct principle IDs. Choose the smallest set that
+        covers the needs of the current turn. Rank the priorities by usefulness
+        and break ties by catalog order. In interaction_guidance.guidance, write
+        one concise instruction for the next Weave reply per priority, in the
+        same order. Synthesize each instruction from that principle's purpose,
+        priorities, avoidances, and guidance. Name a concrete detail grounded
+        in the current turn, such as the creator's subject, preference, constraint,
+        wording, or choice, and say what Weave should do with it. For example,
+        Support Heart could yield "Keep the grandfather's handwritten notes legible
+        when suggesting ways to simplify the recipe booklet."
+      - >-
+        Each instruction should make a distinct contribution and be specific
+        enough to guide the next reply. Avoid copying or generically paraphrasing
+        catalog lines. Honor the creator's preferred depth and pace, and avoid
+        inferring unstated motives, emotions, or preferences. Return guidance only,
+        with no rationale or commentary.
+      - >-
+        Use a single principle when it covers a narrow turn. When the turn
+        supplies no usable evidence, select support_safety and write a brief
+        instruction that invites the creator to clarify at their own pace, without
+        inventing a topic or personal detail.
+      - >-
+        Return exactly one PrincipleGuidance object. Copy user_id, session_id,
+        message_id, and conversation_id from principle_guidance_request. Copy
+        the top-level timestamp from runtime_metadata.timestamp exactly.
+
+  output_format: &principle_guidance_schema
+    type: object
+    additionalProperties: false
+    required: [user_id, session_id, message_id, conversation_id, interaction_guidance, timestamp]
+    properties:
+      user_id: {type: string, minLength: 1}
+      session_id: {type: string, minLength: 1}
+      message_id: {type: string, minLength: 1}
+      conversation_id: {type: string, minLength: 1}
+      interaction_guidance:
+        type: object
+        additionalProperties: false
+        required: [principle_priorities, guidance]
+        properties:
+          principle_priorities:
+            type: array
+            minItems: 1
+            maxItems: 5
+            uniqueItems: true
+            items: {type: string, minLength: 1}
+          guidance:
+            type: array
+            minItems: 1
+            maxItems: 5
+            items: {type: string, minLength: 1}
+      timestamp: {type: string, format: date-time}
+
+  runtime_handoff:
+    before_execution:
+      - Verify the request and query result belong to the same authorized user and query session.
+      - Resolve the target message in current_conversation and use evidence available through that turn.
+      - Pin the principle catalog and evaluation rubric revisions for this request.
+      - >-
+        Supply only relevant historical rows whose rubric comparability and
+        evaluation targets the query adapter can verify. Use success or partial
+        for usable rows. When comparability is unknown, continue with the
+        current conversation as the basis for guidance.
+
+  result_mapping:
+    contract: PrincipleGuidance
+    schema: *principle_guidance_schema
+    fields:
+      user_id: principle_guidance_request.user_id
+      session_id: principle_guidance_request.session_id
+      message_id: principle_guidance_request.message_id
+      conversation_id: principle_guidance_request.conversation_id
+      interaction_guidance: ClaudeStructuredOutput.interaction_guidance
+      timestamp: runtime_metadata.timestamp
+    validation:
+      - Validate the full ClaudeStructuredOutput response against the PrincipleGuidance schema.
+      - Verify all four returned IDs and the timestamp against their supplied values.
+      - Check that every priority ID exists in the resolved interaction principles.
+      - >-
+        Verify that each ranked principle contributes exactly one distinct,
+        nonblank instruction in priority order. Reject copied catalog guidance.

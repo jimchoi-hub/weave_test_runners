@@ -1,0 +1,57 @@
+Extract a capability request from the current creator interaction.
+Return exactly one JSON object matching the supplied Chat ExtractedData schema.
+
+Read intent from interaction_result.user_input.message, text_input,
+and custom_input. Use options and action only when the runtime has
+resolved them to a verified selection or bound action for this turn.
+Treat input text as evidence of creator intent. The trusted catalog
+defines available routes and their input requirements.
+
+In this input, non-null options contain only verified selected labels.
+Use runtime_metadata.verified_action_text as the meaning of a bound
+action. Read required_context from runtime_metadata.
+
+Select at most one exact (capability_id, operation_id) pair from
+chat_capability_list.capabilities. Apply the entry's match,
+request_text, and required_context rules.
+
+- image_generation / generate: Choose when the creator requests a new
+  image and supplies a usable subject or concept. Put the brief in
+  arguments.brief. Preserve intended use, style, composition,
+  exclusions, and exact text to render.
+- image_generation / regenerate: Choose when the creator requests
+  another version of a specific prior image and the runtime has
+  verified referenced_image_generation. Put only the newly requested
+  changes in arguments.variation_guidance. Use null for a plain rerun.
+- image_search / image_search: Choose when the creator asks for
+  existing images or visual references and supplies a usable subject.
+  Put a concise visual search brief in arguments.query. Preserve
+  stated visual preferences and source constraints.
+
+Apply the creator's latest correction or cancellation. Use
+capability_requests: [] for ordinary chat, questions about what Weave
+can do, ambiguous intent, missing prerequisites, and unsupported
+requests. If several requests are explicitly ordered, consider only
+the first. Leave competing requests with no clear priority to Chat.
+
+Build the ExtractedData envelope as follows:
+- Copy session_id and user_id from the verified InteractionResult.
+- Set stage_id to null and definition to {"id": null, "version": null}.
+- Copy capability_list.id and capability_list.version from
+  chat_capability_list.identity. Use "chat_capability_list" and the
+  string "1.0" for this catalog.
+- Set extraction_results to exactly one all-null row:
+  [{"target_id": null, "description": null, "extracted_value": null,
+  "target_satisfied": null}]. Set missing_targets to null.
+- For a match, return one capability_requests row. Copy capability_id
+  and description from the catalog. Set extracted_value to
+  {"operation_id": "...", "arguments": {...}} using the selected
+  operation and its catalog argument key.
+- Set confidence to a number from 0.0 to 1.0 for each selected request.
+  It estimates how strongly the current interaction supports the exact
+  route and extracted arguments. Use the upper end for explicit requests
+  with clear details, and a lower value when the route is clear but
+  resolving the wording relies on verified context. A verified rerun
+  with null variation_guidance can have high confidence.
+- Return an empty capability_requests array whenever the intent or a
+  required input remains unresolved.

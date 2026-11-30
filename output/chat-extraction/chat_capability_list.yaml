@@ -1,0 +1,65 @@
+chat_capability_list:
+  version: 1
+  capabilities:
+    - capability_id: option_generation
+      operation_id: generate
+      definition_ref: option_generation_policy.general
+      description: Generate distinct candidate options for a stated creative task or decision.
+      request_text:
+        argument_key: brief
+        required: true
+      required_context: []
+      match: The user asks for ideas, alternatives, or drafts and gives a subject. Preserve any requested count, format, language, or selection criteria in the brief.
+
+    - capability_id: image_search
+      operation_id: search
+      definition_ref: image_search_policy.image_search
+      description: Find existing example images for a concrete visual subject.
+      request_text:
+        argument_key: query
+        required: true
+      required_context: []
+      match: >
+        The creator asks for existing visual references, or examples materially help
+        answer a visual question grounded in the current response or a verified chat
+        reference. Preserve the subject, relevant visual preferences, and stated source
+        constraints in the query. Honor requests for a text-only answer.
+
+    - capability_id: image_generation
+      operation_id: generate
+      definition_ref: generation_definition.general_image_generation
+      description: Create new image artwork from a usable brief.
+      request_text:
+        argument_key: brief
+        required: true
+      required_context: []
+      match: The user asks for a new visual and supplies its subject or concept. Preserve stated use, style, composition, exclusions, and exact text to render.
+
+    - capability_id: image_generation
+      operation_id: regenerate
+      definition_ref: generation_definition.general
+      description: Generate another version from an eligible prior image-generation brief.
+      request_text:
+        argument_key: variation_guidance
+        required: false
+      required_context: [referenced_image_generation]
+      match: The user asks to rerun or vary a specific generated result resolved by the runtime. Return only newly requested variation guidance, or null for a plain rerun.
+
+  interviews:
+    - experience_id: profile_image_interview
+      operation_id: begin
+      title: Profile image interview
+      description: Guide the creator through choices for a Resonance profile image or logo.
+      suggest_when: The creator asks for this interview or wants help developing a profile-image direction and still needs to make visual choices.
+
+    - experience_id: cover_image_interview
+      operation_id: begin
+      title: Cover image interview
+      description: Guide the creator through choices for a Resonance cover image.
+      suggest_when: The creator asks for this interview or wants help developing the direction for their Resonance cover image.
+
+    - experience_id: creator_profile_interview
+      operation_id: begin
+      title: Creator profile interview
+      description: Help the creator define or refine their Resonance profile, including what they offer and how they describe it.
+      suggest_when: The creator asks for this interview or wants guided help shaping their profile across several foundational choices.

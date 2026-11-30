@@ -1,0 +1,84 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["decision"],
+  "properties": {
+    "decision": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind"],
+          "properties": {"kind": {"const": "none"}}
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "question"],
+          "properties": {
+            "kind": {"const": "clarify"},
+            "question": {"type": "string"}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "capability_id", "operation_id", "request_text"],
+          "properties": {
+            "kind": {"const": "request_capability"},
+            "capability_id": {"const": "option_generation"},
+            "operation_id": {"const": "generate"},
+            "request_text": {"type": "string"}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "capability_id", "operation_id", "request_text"],
+          "properties": {
+            "kind": {"const": "request_capability"},
+            "capability_id": {"const": "image_search"},
+            "operation_id": {"const": "search"},
+            "request_text": {"type": "string"}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "capability_id", "operation_id", "request_text"],
+          "properties": {
+            "kind": {"const": "request_capability"},
+            "capability_id": {"const": "image_generation"},
+            "operation_id": {"const": "generate"},
+            "request_text": {"type": "string"}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "capability_id", "operation_id", "request_text"],
+          "properties": {
+            "kind": {"const": "request_capability"},
+            "capability_id": {"const": "image_generation"},
+            "operation_id": {"const": "regenerate"},
+            "request_text": {"type": ["string", "null"]}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "experience_id", "operation_id", "basis", "reason"],
+          "properties": {
+            "kind": {"const": "suggest_interview"},
+            "experience_id": {
+              "enum": ["profile_image_interview", "cover_image_interview", "creator_profile_interview"]
+            },
+            "operation_id": {"const": "begin"},
+            "basis": {"enum": ["explicit_request", "guided_setup"]},
+            "reason": {"type": "string"}
+          }
+        }
+      ]
+    }
+  }
+}

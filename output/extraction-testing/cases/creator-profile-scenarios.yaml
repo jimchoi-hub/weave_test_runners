@@ -1,0 +1,250 @@
+cases:
+  # Opening and completion are routing stages with no extraction targets.
+  - id: opening-begin-bypasses-extraction
+    stage: opening
+    scenario: routing
+    user_input: {action: begin}
+    expected: {rejection: outside_extraction}
+  - id: opening-skip-with-stale-text
+    stage: opening
+    scenario: routing
+    user_input: {action: skip, text_input: I sell handmade cups.}
+    expected: {rejection: outside_extraction}
+  - id: opening-exit-bypasses-extraction
+    stage: opening
+    scenario: routing
+    user_input: {action: exit}
+    expected: {rejection: outside_extraction}
+  - id: opening-text-without-action
+    stage: opening
+    scenario: routing
+    user_input: {action: null, text_input: Hello there.}
+    expected: {rejection: outside_extraction}
+
+  - id: name-exact-after-trimming
+    stage: business_or_project_name
+    scenario: fulfilled
+    user_input: {action: continue_with_name, text_input: '  Taller Ñandú  '}
+    mock_value: Taller Ñandú
+    expected: {exact: Taller Ñandú}
+  - id: name-skip-ignores-stale-text
+    stage: business_or_project_name
+    scenario: unfulfilled
+    user_input: {action: skip, text_input: Stale name}
+    expected: {exact: null}
+  - id: name-idea-without-submitted-name
+    stage: business_or_project_name
+    scenario: partial
+    user_input:
+      action: continue_with_name
+      message: I'm leaning toward a name with Clay in it, but I haven't entered one yet.
+    expected: {exact: null}
+  - id: name-missing-input
+    stage: business_or_project_name
+    scenario: missing
+    user_input: {action: continue_with_name}
+    expected: {exact: null}
+
+  - id: offering-current-product
+    stage: what_they_want_to_share
+    scenario: fulfilled
+    user_input: {text_input: I sell handwoven baskets at the Saturday market.}
+    mock_value: Sells handwoven baskets at the Saturday market.
+    expected:
+      facts:
+        current sale: '(?i)\b(sell\w*|offers?|selling|vendors?)\b'
+        product: '(?i)\bbaskets?\b'
+        handmade: '(?i)\b(hand[- ]?woven|woven by hand|handmade)\b'
+      forbidden:
+        future-only offering: '(?i)\b(hopes? to sell|plans? to sell|would like to sell)\b'
+  - id: offering-unrelated-input
+    stage: what_they_want_to_share
+    scenario: unfulfilled
+    user_input: {text_input: Thanks for explaining how the profile works.}
+    mock_value: null
+    expected: {exact: null}
+  - id: offering-medium-without-offering
+    stage: what_they_want_to_share
+    scenario: partial
+    user_input: {text_input: Clay is the medium I want to work with. I haven't decided what to share.}
+    mock_value: null
+    expected: {exact: null}
+  - id: offering-missing-input
+    stage: what_they_want_to_share
+    scenario: missing
+    user_input: {action: continue}
+    expected: {exact: null}
+
+  - id: experience-describes-desired-feeling
+    stage: intended_experience
+    scenario: fulfilled
+    user_input: {text_input: I want beginners to feel relaxed and capable of making something themselves.}
+    mock_value: Wants beginners to feel relaxed and capable of making something themselves.
+    expected:
+      facts:
+        relaxed: '(?i)\b(relax\w*|calm|at ease|unhurried)\b'
+        able to make something: '(?i)\b(capab\w*|confiden\w*|able|can|skill\w*)\b'
+  - id: experience-unrelated-input
+    stage: intended_experience
+    scenario: unfulfilled
+    user_input: {text_input: My email address changed.}
+    mock_value: null
+    expected: {exact: null}
+  - id: experience-offering-without-intended-experience
+    stage: intended_experience
+    scenario: partial
+    user_input: {text_input: I teach Saturday pottery classes. I haven't figured out what I want students to take away.}
+    mock_value: null
+    expected: {exact: null}
+  - id: experience-missing-input
+    stage: intended_experience
+    scenario: missing
+    user_input: {action: continue}
+    expected: {exact: null}
+
+  - id: resonance-creator-realization
+    stage: resonance_moment
+    scenario: fulfilled
+    user_input: {text_input: 'When I repaired my first cracked cup, I realized pottery helps me slow down and be patient.'}
+    mock_value: Repairing my first cracked cup showed me how pottery helps me slow down and be patient.
+    expected:
+      facts:
+        cracked cup: '(?i)\b(crack\w*|broken|damaged)\b.*\b(cup|mug)\b|\b(cup|mug)\b.*\b(crack\w*|broken|damaged)\b'
+        personal realization: '(?i)\b(slow\w* down|patien\w*|unhurried)\b'
+  - id: resonance-unrelated-input
+    stage: resonance_moment
+    scenario: unfulfilled
+    user_input: {text_input: 'Could you help me update my profile photo?'}
+    mock_value: null
+    expected: {exact: null}
+  - id: resonance-compliment-only
+    stage: resonance_moment
+    scenario: partial
+    user_input: {text_input: A customer said they liked my cup.}
+    mock_value: null
+    expected: {exact: null}
+  - id: resonance-missing-input
+    stage: resonance_moment
+    scenario: missing
+    user_input: {action: continue}
+    expected: {exact: null}
+
+  - id: people-future-audience
+    stage: resonant_people
+    scenario: fulfilled
+    user_input: {text_input: "I haven't had customers yet, but I'd love to teach beginners."}
+    mock_value: I'd love to teach beginners.
+    expected:
+      facts:
+        future intent: '(?i)\b(would|want\w*|hop\w*|plan\w*|love|future|interested|eager|aim\w*|aspir\w*)\b'
+        audience: '(?i)\b(beginners?|newcomers?|novices?|first[- ]timers?|people new to)\b'
+  - id: people-unrelated-input
+    stage: resonant_people
+    scenario: unfulfilled
+    user_input: {text_input: My studio is on the second floor.}
+    mock_value: null
+    expected: {exact: null}
+  - id: people-no-audience
+    stage: resonant_people
+    scenario: partial
+    user_input: {text_input: I haven't had customers yet.}
+    mock_value: null
+    expected: {exact: null}
+  - id: people-missing-input
+    stage: resonant_people
+    scenario: missing
+    user_input: {action: continue}
+    expected: {exact: null}
+
+  - id: vision-local-change
+    stage: creator_vision
+    scenario: fulfilled
+    user_input: {text_input: I want my neighbors to feel welcome making things by hand.}
+    mock_value: Wants neighbors to feel welcome making things by hand.
+    expected:
+      facts:
+        local people: '(?i)\b(neighbou?rs?|neighbou?rhood|local|community)\b'
+        welcoming participation: '(?i)\b(welcom\w*|includ\w*|belong\w*|invit\w*)\b'
+        making by hand: '(?i)\b(hand|hands|hands[- ]on|handmade|craft\w*)\b'
+  - id: vision-unrelated-input
+    stage: creator_vision
+    scenario: unfulfilled
+    user_input: {text_input: My studio is closed on Mondays.}
+    mock_value: null
+    expected: {exact: null}
+  - id: vision-aspiration-without-specific-change
+    stage: creator_vision
+    scenario: partial
+    user_input: {text_input: I hope my work makes a difference, but I don't know what I hope will change.}
+    mock_value: null
+    expected: {exact: null}
+  - id: vision-missing-input
+    stage: creator_vision
+    scenario: missing
+    user_input: {action: continue}
+    expected: {exact: null}
+
+  - id: style-rendered-selection-and-custom
+    stage: expression_style
+    scenario: fulfilled
+    user_input: {options: [grounded], custom_input: '  Earthy textures  '}
+    mock_value: {selected_labels: [Grounded & Warm], custom_input: Earthy textures}
+    expected: {exact: {selected_labels: [Grounded & Warm], custom_input: Earthy textures}}
+  - id: style-stale-selection
+    stage: expression_style
+    scenario: unfulfilled
+    user_input: {options: [old-style]}
+    expected: {rejection: invalid_selection}
+  - id: style-valid-and-stale-selections
+    stage: expression_style
+    scenario: partial
+    user_input: {options: [grounded, old-style]}
+    expected: {rejection: invalid_selection}
+  - id: style-missing-input
+    stage: expression_style
+    scenario: missing
+    user_input: {action: continue}
+    expected: {exact: null}
+
+  - id: foundation-valid-selection
+    stage: foundation_generation
+    scenario: fulfilled
+    user_input: {action: accept, options: [headline]}
+    mock_value: {selected_labels: [Pottery workshops for curious beginners]}
+    expected: {exact: {selected_labels: [Pottery workshops for curious beginners]}}
+  - id: foundation-stale-selection
+    stage: foundation_generation
+    scenario: unfulfilled
+    user_input: {action: accept, options: [old-headline]}
+    expected: {rejection: invalid_selection}
+  - id: foundation-valid-and-stale-selections
+    stage: foundation_generation
+    scenario: partial
+    user_input: {action: accept, options: [headline, old-headline]}
+    expected: {rejection: invalid_selection}
+  - id: foundation-missing-input
+    stage: foundation_generation
+    scenario: missing
+    user_input: {action: accept}
+    expected: {exact: null}
+
+  - id: completion-finish-bypasses-extraction
+    stage: completion
+    scenario: routing
+    user_input: {action: finish_for_now}
+    expected: {rejection: outside_extraction}
+  - id: completion-profile-image-bypasses-extraction
+    stage: completion
+    scenario: routing
+    user_input: {action: create_profile_image}
+    expected: {rejection: outside_extraction}
+  - id: completion-refine-profile-bypasses-extraction
+    stage: completion
+    scenario: routing
+    user_input: {action: refine_profile, text_input: Please make the headline shorter.}
+    expected: {rejection: outside_extraction}
+  - id: completion-exit-bypasses-extraction
+    stage: completion
+    scenario: routing
+    user_input: {action: exit}
+    expected: {rejection: outside_extraction}

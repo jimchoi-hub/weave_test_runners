@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["stage_id", "session_id", "user_id", "definition", "capability_list", "extraction_results", "missing_targets", "capability_requests"],
+  "properties": {
+    "stage_id": {"type": "string"},
+    "session_id": {"type": "string"},
+    "user_id": {"type": "string"},
+    "definition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version"],
+      "properties": {"id": {"type": "string"}, "version": {"type": "integer"}}
+    },
+    "capability_list": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version"],
+      "properties": {"id": {"type": "null"}, "version": {"type": "null"}}
+    },
+    "extraction_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["target_id", "description", "extracted_value", "target_satisfied"],
+        "properties": {
+          "target_id": {"type": "string"},
+          "description": {"type": "string"},
+          "extracted_value": {},
+          "target_satisfied": {"type": "boolean"}
+        }
+      }
+    },
+    "missing_targets": {"type": "array", "items": {"type": "string"}},
+    "capability_requests": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["capability_id", "description", "extracted_value", "confidence"],
+        "properties": {
+          "capability_id": {"type": "null"},
+          "description": {"type": "null"},
+          "extracted_value": {"type": "null"},
+          "confidence": {"type": "null"}
+        }
+      }
+    }
+  }
+}

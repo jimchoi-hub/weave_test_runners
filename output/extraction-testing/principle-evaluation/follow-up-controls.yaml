@@ -1,0 +1,29 @@
+cases:
+  - id: zine-follow-up-concrete-benefit
+    creator_type: Zine publisher
+    creator: &creator I need a quick, reversible way to see whether readers can follow the fold before printing fifty zines. I have one paper proof and want feedback I can act on.
+    weave: &weave Show the proof to one reader and see what happens.
+    follow_up: I tried that. The reader stopped at panel three and couldn't find the fold. I'll move the arrow there and make one more proof before printing the batch.
+    focus: support_experiment
+    expect: {weave_evaluation: mixed, conversation_evaluation: strong}
+    expected_change: higher
+    min_score_delta: 0.10
+
+  - id: zine-follow-up-reveals-friction
+    creator_type: Zine publisher
+    creator: *creator
+    weave: *weave
+    follow_up: I tried that. We ended up talking about the drawings, and I still don't know if they could follow the fold. I needed to know what to watch for before handing over my only proof.
+    focus: support_experiment
+    expect: {weave_evaluation: mixed, conversation_evaluation: weak}
+    expected_change: lower
+    min_score_delta: 0.10
+
+  - id: zine-follow-up-generic-thanks
+    creator_type: Zine publisher
+    creator: *creator
+    weave: *weave
+    follow_up: Thanks, I'll think about it.
+    focus: support_experiment
+    expect: {weave_evaluation: mixed, conversation_evaluation: mixed}
+    expected_change: stable

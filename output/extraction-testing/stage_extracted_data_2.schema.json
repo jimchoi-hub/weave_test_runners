@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["stage_id", "session_id", "user_id", "definition", "capability_list", "extraction_results", "missing_targets", "capability_requests"],
+  "properties": {
+    "stage_id": {"type": ["string", "null"]},
+    "session_id": {"type": "string"},
+    "user_id": {"type": "string"},
+    "definition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version"],
+      "properties": {
+        "id": {"type": ["string", "null"]},
+        "version": {"type": ["string", "null"]}
+      }
+    },
+    "capability_list": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version"],
+      "properties": {
+        "id": {"type": ["string", "null"]},
+        "version": {"type": ["string", "null"]}
+      }
+    },
+    "extraction_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["target_id", "extracted_value", "target_satisfied"],
+        "properties": {
+          "target_id": {"type": ["string", "null"]},
+          "extracted_value": {},
+          "target_satisfied": {"type": ["boolean", "null"]}
+        }
+      }
+    },
+    "missing_targets": {"type": ["array", "null"], "items": {"type": "string"}},
+    "capability_requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["capability_id", "extracted_value", "confidence"],
+        "properties": {
+          "capability_id": {"type": ["string", "null"]},
+          "extracted_value": {},
+          "confidence": {"type": ["number", "null"]}
+        }
+      }
+    }
+  }
+}

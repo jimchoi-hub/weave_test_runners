@@ -1,0 +1,56 @@
+image_search_policy:
+  identity:
+    id: image_search_policy
+    version: "1.0"
+    category: operation
+
+  option_image_search:
+    search_type: visual_reference
+    query_generation:
+      queries_per_option: 1
+      search_intent: >
+        Find visual references that represent each expression style through
+        imagery, composition, colors, textures, and atmosphere.
+      guidance:
+        - Use each option's title and description.
+        - Generate visually descriptive search queries.
+        - Avoid overly abstract search terms.
+        - Prioritize visual references over explanatory articles.
+
+  retrieval:
+    provider: brave
+    execution_mode: parallel
+    results_per_query: 8
+    safesearch: strict
+
+  ranking:
+    enabled: true
+    provider: openclip
+    model_id: ViT-B-32
+    pretrained: laion2b_s34b_b79k
+    metric: cosine_similarity
+
+  selection:
+    images_per_option: 4
+    sort_by: similarity_score
+    avoid_duplicates: true
+
+  image_search:
+    search_type: visual_reference
+    input:
+      query:
+        source: arguments.query
+        required: true
+    query_generation:
+      enabled: false
+    retrieval:
+      provider: brave
+      execution_mode: sequential
+      results_per_query: 8
+      safesearch: strict
+    ranking:
+      enabled: false
+    selection:
+      images_per_query: 4
+      sort_by: provider_rank
+      avoid_duplicates: true

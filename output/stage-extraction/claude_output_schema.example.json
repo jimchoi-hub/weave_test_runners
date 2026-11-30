@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["values"],
+  "properties": {
+    "values": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["creator_name", "offering", "work_status"],
+      "properties": {
+        "creator_name": {
+          "type": ["string", "null"]
+        },
+        "offering": {
+          "type": ["string", "null"]
+        },
+        "work_status": {
+          "type": ["string", "null"],
+          "enum": ["active", "planned", null]
+        }
+      }
+    }
+  }
+}

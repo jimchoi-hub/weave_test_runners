@@ -1,0 +1,23 @@
+{
+  "extraction_id": "b68dd7b6-1e43-5afe-bc28-364517445e64",
+  "stage_id": "what_they_want_to_share",
+  "session_id": "session_mock_profile",
+  "user_id": "user_mock_creator",
+  "definition": {
+    "id": "creator_profile_interview",
+    "version": 1
+  },
+  "capability_list": {
+    "version": null
+  },
+  "extraction_results": [
+    {
+      "target_id": "offering",
+      "description": "The product, service, session, or experience the creator offers or hopes to offer.",
+      "extracted_value": "Hopes to offer weekend pottery workshops where beginners can make their first cup.",
+      "target_satisfied": true
+    }
+  ],
+  "missing_targets": [],
+  "capability_requests": []
+}
