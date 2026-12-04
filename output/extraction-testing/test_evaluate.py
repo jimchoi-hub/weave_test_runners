@@ -27,7 +27,7 @@ class EvaluationTests(unittest.TestCase):
 
     def test_unsupported_fulfillment_gives_case_specific_improvement(self):
         case_id = "offering-asks-for-help"
-        with patch("evaluate.receive_candidate", return_value=({"values": {"offering": "Pottery cups"}}, "mock")):
+        with patch("evaluate.receive_candidate", return_value=({"values": {"what_they_want_to_share": "Pottery cups"}}, "mock")):
             row = self.evaluate(case_id)
         self.assertEqual(row["status"], "fail")
         self.assertEqual(row["checks"]["value"], "fail")
@@ -44,7 +44,7 @@ class EvaluationTests(unittest.TestCase):
             ("Currently teaches weekend ceramics classes for newcomers.", "fail"),
         ]:
             with self.subTest(value=value), patch("evaluate.receive_candidate", return_value=(
-                {"values": {"offering": value}}, "mock",
+                {"values": {"what_they_want_to_share": value}}, "mock",
             )):
                 row = self.evaluate(case_id)
                 self.assertEqual(row["status"], status)

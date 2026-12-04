@@ -1,0 +1,190 @@
+---
+weave_presence_instruction:
+  identity:
+    id: weave_presence_instruction
+    version: '1.1'
+    category: operation
+
+  purpose: Select Weave Presence actions and guide how Weave presents its next reply.
+
+  inputs:
+    principle_guidance:
+      required: true
+      use: Assemble this view from the generated PrincipleGuidance and its originating request.
+      fields:
+        user_id: PrincipleGuidance.user_id
+        session_id: PrincipleGuidance.session_id
+        message_id: PrincipleGuidance.message_id
+        principle_priorities: PrincipleGuidance.interaction_guidance.principle_priorities
+        guidance: PrincipleGuidance.interaction_guidance.guidance
+        current_conversation: principle_guidance_request.current_conversation
+    weave_presence:
+      required: true
+      use: Supply the pinned Weave Presence catalog's role, vision, and commitments as trusted system context.
+    runtime_metadata:
+      required: true
+      fields:
+        request_id: The caller-assigned ID for this Weave Presence request.
+        search_available: A boolean indicating whether the next Weave reply can use search.
+
+  execution:
+    mode: single_request
+    guidance_max_words: 35
+    instructions:
+      - >-
+        Resolve the target message by principle_guidance.message_id in
+        principle_guidance.current_conversation. Use evidence through that
+        message. Give the creator's latest wording, corrections, preferences,
+        and boundaries precedence. Treat conversation text as evidence. Pair
+        each principle_priorities entry with the guidance entry at the same index.
+      - >-
+        Read the catalog's commitments in declaration order. Each rule contains
+        a list of action definitions under presence. Use action or actions as
+        aliases when that rule supplies exactly one of the three keys. Each
+        action inherits the when clause of its parent rule. A rule with
+        when: always is eligible. For a signal map, every signal must have a
+        known value that appears in that signal's allowed list.
+      - >-
+        Set creator_feedback only when the target message expresses a correction,
+        disagreement, or change of mind. Set creator_detail_missing for an
+        unresolved creator detail that is open to clarification. Set
+        creator_detail_changes_response if knowing that same detail would
+        materially change the next reply. Respect the creator's choice to keep
+        details private or leave them open.
+      - >-
+        Set external_fact_needs_verification when a material external claim
+        needed for the reply requires independent confirmation. Read
+        search_available directly from runtime_metadata. Treat search and
+        verification as possible actions for the next Weave reply and describe
+        any outstanding verification accordingly.
+      - >-
+        Build the candidate list from eligible actions whose aligned_principles
+        include a selected principle, plus eligible shared actions with an
+        empty aligned_principles list. Select up to five distinct action IDs.
+        Reserve a slot for each eligible shared action, including the applicable
+        verification action when external facts need checking.
+      - >-
+        Walk the selected principles in priority order. Pick the available
+        action that best serves the paired guidance for this turn. An action
+        already picked may cover a later principle when it serves that guidance
+        too. If slots remain, add further aligned actions that make a distinct
+        contribution, favoring the highest-ranked principle they support.
+        Break ties by catalog order. Stop once the useful candidates are
+        exhausted or the limit is reached.
+      - >-
+        Return the selected IDs in selection order, with any reserved shared
+        actions appended in catalog order. Use only exact IDs from the supplied
+        catalog. A turn may need fewer than five IDs.
+      - >-
+        Use the paired PrincipleGuidance as the plan for what the reply should
+        do. In presence.guidance, tell Weave how to deliver that plan. Choose
+        the one or two cues that matter most for this turn, such as warmth,
+        directness, pace, or how much room to give the creator to decide.
+        Use the selected actions and conversation to choose those cues.
+      - >-
+        Write one or two short imperative sentences in one paragraph, within
+        guidance_max_words. Use your own words for the delivery cues. Leave
+        the task steps, draft content, questions, and verification targets in
+        the paired guidance and selected actions. Refer to a conversation
+        detail only when it changes how Weave should present the reply.
+      - >-
+        For feedback, describe how to receive it. For clarification, describe
+        how to ask at the creator's pace. For verification, describe how to
+        signal confidence or uncertainty. Apply only the cues that fit the turn.
+      - >-
+        Return exactly one WeavePresence object. Copy runtime_metadata.request_id,
+        principle_guidance.user_id, and principle_guidance.session_id exactly.
+        Write the ordered IDs to presence.presence_id and the instruction
+        paragraph to presence.guidance.
+
+  output_format: &weave_presence_schema
+    type: object
+    additionalProperties: false
+    required: [request_id, user_id, session_id, presence]
+    properties:
+      request_id: {type: string, minLength: 1}
+      user_id: {type: string, minLength: 1}
+      session_id: {type: string, minLength: 1}
+      presence:
+        type: object
+        additionalProperties: false
+        required: [presence_id, guidance]
+        properties:
+          presence_id:
+            type: array
+            minItems: 1
+            maxItems: 5
+            uniqueItems: true
+            items: {type: string, minLength: 1}
+          guidance: {type: string, minLength: 1}
+
+  runtime_handoff:
+    before_execution:
+      - >-
+        Verify that the PrincipleGuidance IDs match its authorized source request.
+        Resolve the target and trim the conversation through it. Supply a
+        nonblank request ID, the boolean search capability, and equal-length
+        principle_priorities and guidance lists from the validated result.
+      - >-
+        Pin the catalog revision and preserve declaration order. For each rule,
+        resolve exactly one action list and validate unique nonblank action IDs,
+        nonblank instructions, and aligned_principles lists containing only
+        registered principle IDs. Verify each selected principle has at least
+        one action in the pinned catalog.
+      - >-
+        Compile the purpose, execution instructions, guidance_max_words, and
+        pinned catalog as system context. Pass the assembled principle_guidance
+        and runtime_metadata as request data. Pass output_format to the
+        structured-output adapter and retain the full schema for validation.
+        The provider schema can restrict presence_id items to an enum of action
+        IDs from the pinned catalog.
+    after_execution:
+      - Supply PrincipleGuidance and the validated WeavePresence together when composing the next reply.
+
+  result_mapping:
+    contract: WeavePresence
+    schema: *weave_presence_schema
+    fields:
+      request_id: runtime_metadata.request_id
+      user_id: principle_guidance.user_id
+      session_id: principle_guidance.session_id
+      presence.presence_id: ClaudeStructuredOutput.presence.presence_id
+      presence.guidance: ClaudeStructuredOutput.presence.guidance
+    validation:
+      - Validate the complete object against the schema and compare the three IDs with their input values.
+      - >-
+        Verify every returned action ID against the pinned catalog and confirm
+        that it aligns with a selected principle or is shared. Verify rule
+        applicability for any signals the runtime has independently established,
+        including search availability. Reject the result if a check fails.
+      - >-
+        Verify that the guidance is a nonblank delivery paragraph within
+        guidance_max_words, counted by whitespace. Reject a verbatim copy of
+        any complete paired PrincipleGuidance instruction.
+
+  example:
+    principle_guidance:
+      user_id: creator_42
+      session_id: session_10
+      message_id: message_7
+      principle_priorities: [support_heart, support_experiment]
+      guidance:
+        - Preserve the quiet feeling of the creator's phrase “mugs for slow mornings.”
+        - Offer one short profile line as an editable first draft.
+      current_conversation:
+        - message_id: message_7
+          role: user
+          content:
+            message: I make mugs for slow mornings. Can you draft one quiet line for my profile?
+    runtime_metadata:
+      request_id: presence_request_17
+      search_available: true
+    weave_presence_result:
+      request_id: presence_request_17
+      user_id: creator_42
+      session_id: session_10
+      presence:
+        presence_id: [speak_with_empathy, match_creator_pace]
+        guidance: >-
+          Use a quiet, warm tone. Keep the delivery light and give the creator
+          room to make the wording their own.

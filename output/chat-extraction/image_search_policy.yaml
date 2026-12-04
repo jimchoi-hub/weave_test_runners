@@ -23,17 +23,67 @@ image_search_policy:
     results_per_query: 8
     safesearch: strict
 
+  # Shared ranking for option_image_search. Each candidate image is a separate
+  # document input. Voyage's input_type is set for the whole request, so embed
+  # query text and candidate images in separate requests.
   ranking:
     enabled: true
-    provider: openclip
-    model_id: ViT-B-32
-    pretrained: laion2b_s34b_b79k
+    provider: voyage
+    model_id: voyage-multimodal-3.5
     metric: cosine_similarity
+    query_embedding:
+      input_type: query
+      content_type: text
+      source: option_title_and_description
+    candidate_embedding:
+      input_type: document
+      content_type: image_url
+      source: candidate.image_url
 
   selection:
     images_per_option: 4
     sort_by: similarity_score
     avoid_duplicates: true
+
+  relevant_image_search:
+    search_type: visual_reference
+    input:
+      search_brief:
+        source:
+          user_response: capability_execution_request.executing_capability.context.user_response
+          weave_input: capability_execution_request.executing_capability.context.weave_input
+        required: true
+    query_generation:
+      search_intent: >-
+        Find existing images that illustrate the requested subject, activity,
+        or visual concept.
+      guidance:
+        - Turn the resolved search brief into one concise, visually descriptive query.
+        - Preserve named subjects, visual requirements, and explicit source constraints.
+        - Use concrete visual terms grounded in the brief.
+        - Use the requested image format when it helps narrow the search.
+    retrieval:
+      provider: brave
+      execution_mode: sequential
+      results_per_query: 8
+      safesearch: strict
+    ranking:
+      enabled: true
+      provider: voyage
+      model_id: voyage-multimodal-3.5
+      metric: cosine_similarity
+      query_embedding:
+        input_type: query
+        content_type: text
+        source: search_brief
+      candidate_embedding:
+        input_type: document
+        content_type: image_url
+        source: candidate.image_url
+    selection:
+      images_per_option: 4
+      sort_by: similarity_score
+      avoid_duplicates: true
 
   image_search:
     search_type: visual_reference

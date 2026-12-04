@@ -20,7 +20,7 @@
     "definition": {"id": "creator_profile_interview", "version": 1},
     "targets": [
       {
-        "target_id": "offering",
+        "target_id": "what_they_want_to_share",
         "description": "The product, service, session, or experience the creator offers or hopes to offer.",
         "required": true,
         "skippable": false,
@@ -34,6 +34,6 @@
     "Keep the distinction between an existing offering and something the creator hopes to offer."
   ],
   "mock_response": {
-    "values": {"offering": "Hopes to offer weekend pottery workshops where beginners can make their first cup."}
+    "values": {"what_they_want_to_share": "Hopes to offer weekend pottery workshops where beginners can make their first cup."}
   }
 }

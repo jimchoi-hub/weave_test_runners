@@ -18,9 +18,9 @@ python3 -m venv .venv
 .venv/bin/python output/extraction-testing/run.py stage output/extraction-testing/cases/creator-offering-unsatisfied.json
 ```
 
-The fixture combines a mock `interaction_result` with `target_data` for `creator_profile_interview`, stage `what_they_want_to_share`, using synthetic wire revision `1`. The default prompt operation is `stage_extraction_prompt` version `1.1`. The mock candidate yields an `offering` row with `target_satisfied: true` and an empty `missing_targets` list. Use the named Stage runner below for the StageUpdater contract. [Prompt operation](../stage-extraction/stage_extraction_prompt.yaml) · [Expected shared adapter output](cases/creator-offering.expected.json)
+The fixture combines a mock `interaction_result` with `target_data` for `creator_profile_interview`, stage `what_they_want_to_share`, using synthetic wire revision `1`. The default prompt operation is `stage_extraction_prompt` version `1.1`. The mock candidate yields an `what_they_want_to_share` row with `target_satisfied: true` and an empty `missing_targets` list. Use the named Stage runner below for the StageUpdater contract. [Prompt operation](../stage-extraction/stage_extraction_prompt.yaml) · [Expected shared adapter output](cases/creator-offering.expected.json)
 
-`creator-offering-unsatisfied.json` submits a request for help without naming an offering. The mock response returns `offering: null`. The runner emits `extracted_value: null`, `target_satisfied: false`, and `missing_targets: ["offering"]`. [Expected unsatisfied ExtractedData](cases/creator-offering-unsatisfied.expected.json)
+`creator-offering-unsatisfied.json` submits a request for help without naming an offering. The mock response returns `what_they_want_to_share: null`. The runner emits `extracted_value: null`, `target_satisfied: false`, and `missing_targets: ["what_they_want_to_share"]`. [Expected unsatisfied ExtractedData](cases/creator-offering-unsatisfied.expected.json)
 
 `creator-name.json` covers the direct extraction path and exact preservation of a name after trimming. The fixtures use resolved targets from the pasted interview.
 

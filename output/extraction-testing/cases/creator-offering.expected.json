@@ -12,7 +12,7 @@
   },
   "extraction_results": [
     {
-      "target_id": "offering",
+      "target_id": "what_they_want_to_share",
       "description": "The product, service, session, or experience the creator offers or hopes to offer.",
       "extracted_value": "Hopes to offer weekend pottery workshops where beginners can make their first cup.",
       "target_satisfied": true

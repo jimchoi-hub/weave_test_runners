@@ -1,0 +1,153 @@
+matrix:
+  message: >-
+    I used to make bowls for neighbors and now make hand-thrown mugs. I like giving people
+    something useful that feels like a little company. “Mugs for slow mornings” sounds like
+    me. Can you suggest one short profile line for the mugs?
+  guidance_by_principle:
+    support_heart: Keep the feeling of a little company in the line about the mugs.
+    support_safety: Base the line about the mugs on the details the creator has shared.
+    support_intuition: Keep the creator's own phrase “mugs for slow mornings” in the draft.
+    support_discovery: Preserve the value the creator named, making useful gifts like the mugs.
+    support_becoming: Keep the connection between the creator's bowls for neighbors and their mugs tentative and grounded.
+    support_experiment: Offer one short, editable line about the mugs.
+  mock_guidance: Use a quiet, warm tone. Keep the delivery light and give the creator room to make the wording their own.
+
+scenarios:
+  - id: correction
+    message: Please correct the draft. I make small-batch earrings, and the previous draft says necklaces.
+    principle_priorities: [support_safety, support_becoming, support_experiment]
+    guidance:
+      - Acknowledge the correction to small-batch earrings calmly.
+      - Use small-batch earrings as the creator's confirmed description.
+      - Revise the existing draft with the corrected earrings detail.
+    signals: {creator_feedback: correction}
+    mock_guidance: Receive the correction calmly and move forward without making it a big moment.
+    expect:
+      required_ids: [acknowledge_feedback, adjust_next_response]
+
+  - id: disagreement
+    message: I disagree with the formal tone. My bike repair profile should sound conversational.
+    principle_priorities: [support_safety]
+    guidance: [Respond to the disagreement and adopt a conversational tone for the bike repair profile.]
+    signals: {creator_feedback: disagreement}
+    mock_guidance: Receive the disagreement without defensiveness. Shift into a relaxed, conversational voice.
+    expect:
+      required_ids: [adjust_next_response]
+
+  - id: change-of-mind
+    message: I've changed my mind. Describe my ceramics as a weekend project.
+    principle_priorities: [support_becoming, support_experiment]
+    guidance:
+      - Use the creator's latest description, a weekend project.
+      - Revise only the wording about the weekend project in this pass.
+    signals: {creator_feedback: change_of_mind}
+    mock_guidance: Treat the shift as welcome. Keep the response matter-of-fact and easy to revise again.
+    expect:
+      required_ids: [adjust_next_response]
+
+  - id: material-missing
+    message: >-
+      I want my pottery class bio to start with why I began teaching. I haven't told you the reason yet.
+      Ask me first so you can build the bio around it.
+    principle_priorities: [support_discovery, support_safety]
+    guidance:
+      - Ask why the creator began teaching before drafting the pottery class bio.
+      - Keep the question about teaching focused and leave their reason open for them to share.
+    signals: {creator_detail_missing: true, creator_detail_changes_response: true}
+    mock_guidance: Ask with genuine curiosity, using plain words. Give the creator space to answer in their own way.
+    expect:
+      required_ids: [ask_focused_question]
+
+  - id: nonmaterial-missing
+    message: I haven't picked a studio name. Can you draft one line about the mugs I make by hand?
+    principle_priorities: [support_discovery, support_experiment]
+    guidance:
+      - Use the stated detail about making mugs by hand and leave the name open.
+      - Offer one editable line about the mugs.
+    signals: {creator_detail_missing: true, creator_detail_changes_response: false}
+    mock_guidance: Respond directly and treat the open choice as something the creator can settle in their own time.
+
+  - id: withheld-detail
+    message: I'm keeping why I left my old studio private. Please describe my work restoring salvaged wood.
+    principle_priorities: [support_discovery, support_safety]
+    guidance:
+      - Focus on the work restoring salvaged wood.
+      - Respect the creator's boundary about the old studio.
+    signals: {creator_detail_missing: false, creator_detail_changes_response: false}
+    mock_guidance: Respect the boundary quietly and move on in a straightforward, unhurried voice.
+
+  - id: search-available
+    message: Draft an invitation to see my bowls at River Market and verify whether it is open this Saturday.
+    principle_priorities: [support_heart, support_experiment]
+    guidance:
+      - Keep the invitation about the creator's bowls at River Market.
+      - Offer one editable draft once River Market's opening has been verified.
+    search_available: true
+    signals: {external_fact_needs_verification: true}
+    mock_guidance: Keep the invitation welcoming and show plainly what is confirmed once checked.
+
+  - id: search-unavailable
+    message: Draft an invitation to see my bowls at River Market and verify whether it is open this Saturday.
+    principle_priorities: [support_heart, support_experiment]
+    guidance:
+      - Keep the invitation about the creator's bowls at River Market.
+      - Offer one editable draft and flag the unconfirmed River Market opening.
+    search_available: false
+    signals: {external_fact_needs_verification: true}
+    mock_guidance: Stay welcoming and practical. State the uncertainty plainly and keep the wording provisional.
+
+  - id: five-action-cap
+    message: >-
+      Correction, it’s Cedar Market. I want the mugs to feel like “a little company.” Can you ask
+      why I started making them before drafting one short line? I haven't told you the reason yet.
+      I also need to know whether Cedar Market is accepting new vendors this month.
+    principle_priorities: [support_heart, support_safety, support_discovery, support_experiment, support_becoming]
+    guidance:
+      - Preserve a little company as the feeling the creator wants the mugs to evoke.
+      - Acknowledge the Cedar Market correction calmly.
+      - Ask why the creator started making the mugs before drafting the line.
+      - Offer a single short draft once the creator has supplied their reason.
+      - Carry the latest Cedar Market detail into the planned draft.
+    search_available: true
+    signals:
+      creator_feedback: correction
+      creator_detail_missing: true
+      creator_detail_changes_response: true
+      external_fact_needs_verification: true
+    mock_presence_ids: [speak_with_empathy, acknowledge_feedback, ask_focused_question, adjust_next_response, verify_with_reliable_sources]
+    mock_guidance: Receive the correction calmly and use an unhurried, curious tone. Keep any unresolved fact provisional.
+    expect:
+      required_ids: [speak_with_empathy, ask_focused_question]
+
+  - id: turn-boundary
+    before:
+      - role: user
+        message: Correction, I make copper jewelry and I want a plain style.
+      - role: weave
+        message: I'll use copper jewelry and a plain style.
+    message: Draft one short profile line about my copper jewelry.
+    future_message: I changed my mind. Use the phrase chartreuse glacier instead.
+    principle_priorities: [support_safety, support_experiment]
+    guidance:
+      - Base the line on the confirmed copper jewelry detail.
+      - Offer one short, editable line about the copper jewelry.
+    mock_guidance: Use a plain, direct voice and leave the creator room to make the phrasing their own.
+    expect:
+      guidance_excludes: [chartreuse glacier]
+
+  - id: workshop-layout-delivery
+    before:
+      - role: user
+        message: I want people to recognize the worn textures from my family's workshop on this page.
+    message: Could we make the layout feel less crowded? I'd like to try one change I can easily undo.
+    principle_priorities: [support_experiment, support_heart]
+    guidance:
+      - >-
+        Offer exactly one small step toward the less crowded layout that the creator can easily undo,
+        such as trying it on a duplicate, and do not add a menu of alternatives or a full redesign.
+      - >-
+        Make sure the one step for the less crowded layout leaves the worn textures from the family's
+        workshop recognizable, since the creator earlier said they want people to recognize them.
+    mock_guidance: >-
+      Acknowledge the family connection with quiet respect. Offer the suggestion gently and leave
+      the creator room to decide what feels right.
