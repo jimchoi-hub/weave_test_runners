@@ -1,0 +1,4 @@
+# Local run outputs can contain private creator text.
+/reports/
+.env
+.env.*

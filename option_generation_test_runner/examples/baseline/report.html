@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>Weave · Option generation report</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#18332d;font:15px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+main{width:min(1100px,94%);margin:2rem auto 5rem}.brand,footer,small{font:600 11px/1.5 ui-monospace,monospace;letter-spacing:1.3px}
+.brand{padding:0 4px 18px}.brand span{float:right;letter-spacing:0;font-weight:400}
+header{padding:clamp(18px,4vw,44px);border-radius:22px;background:#123e37;color:white}
+header small{color:#b1ddce}h1{margin:10px 0;font:normal clamp(35px,6vw,58px)/1.1 Georgia,serif;letter-spacing:-1.2px}
+header p{color:#dfebe4;max-width:650px}p{margin:.7em 0}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1em;border-top:1px solid #57746d;padding-top:1.2em;margin-top:2em}
+.metrics strong{display:block;font-size:28px;font-weight:500}.metrics span{font-size:13px;color:#bddbd0}.meta,footer{color:#577169;font-size:12px}
+h2{margin:2em 0 .65em;font-size:18px;font-weight:600}details.stage{background:#fff;border:1px solid #dae1da;border-radius:12px;margin:8px 0}
+summary{cursor:pointer;display:flex;align-items:center;gap:10px;padding:17px;list-style:none;font-weight:500}summary::-webkit-details-marker{display:none}
+summary::before{content:'+';font:18px monospace;color:#54756c}details[open]>summary::before{content:'−'}
+summary .badge{margin-left:auto}summary:hover{color:#00765b}.badge{display:inline-block;padding:4px 10px;border-radius:18px;background:#f0f2ee;color:#455c56;font-size:12px}
+.PASS.badge,.LOCAL.badge{background:#def2e8;color:#136248}.PENDING.badge{background:#fff2d8;color:#775517}
+.FAIL.badge,.ERROR.badge,.issue{background:#ffe6dc;color:#952f1d}.issue{padding:9px;border-radius:8px}
+.body{padding:0 18px 12px}.tags,.colors{display:flex;gap:6px;flex-wrap:wrap}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+article{border-radius:10px;background:#f5f7f4;padding:16px;overflow-wrap:anywhere}article small{color:#56796e}h3{font-size:16px;margin:.3em 0}
+article p{font:17px/1.5 Georgia,serif}aside{border-top:1px solid #cedcd5;padding-top:10px;font-size:13px}
+.colors span{font:11px monospace;display:flex;gap:4px;align-items:center}.colors i{display:inline-block;width:21px;height:21px;border-radius:50%;border:1px solid #0002}
+.raw summary{font-size:13px;padding:12px 0 0;color:#49685e}pre{padding:18px;background:#163531;color:#deeee6;overflow:auto;max-height:430px;border-radius:10px;font:13px/1.6 monospace}
+footer{margin-top:3em}@media(max-width:700px){.cards{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.brand span{float:none;display:block}summary{padding:12px}.badge{font-size:11px}.meta{overflow-wrap:anywhere}}
+</style></head>
+<body><main><div class="brand"><b>RESONANCE</b> / WEAVE <span>2026-12-22T07:37:00+00:00</span></div>
+<header><small>OPTION GENERATION &nbsp; / &nbsp; POLICY 1.5</small>
+<h1>Fixture replay</h1><p>Saved examples only. No API calls. Theme, factual equivalence and tone need a live Sol evaluation.</p><div class="metrics"><div><strong>1</strong><span>Stages checked</span></div><div><strong>0</strong><span>Local passes</span></div><div><strong>1</strong><span>Issues</span></div><div><strong>0</strong><span>Sol evaluations</span></div></div></header>
+<p class="meta">Expression tone · original v1.4 &nbsp; / &nbsp; policy fixtures → result schemas &nbsp; / &nbsp; gpt-6.2-sol</p>
+<section><h2>Creator profile interview</h2><details class="stage FAIL" open><summary><span>Expression tone</span><span class="badge FAIL">Failed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Description schema · pass</span><span class="badge FAIL">Policy checks · fail</span><span class="badge PENDING">Theme · pending</span><span class="badge FAIL">Name &amp; format · fail</span><span class="badge PENDING">Same facts · pending</span><span class="badge PENDING">Distinct tones · pending</span></div><p><b>Shared meaning</b> · Mina makes stoneware teacups in small batches for everyday use.</p><p class="issue">1: missing exact creator_name | 2: missing exact creator_name | 3: missing exact creator_name</p><div class="cards"><article><small>01</small>
+        <h3>Warm &amp; Personal</h3><div class="colors"></div>
+        <p>I make stoneware cups, and I hope you find one here that you reach for every morning.</p></article><article><small>02</small>
+        <h3>Clear &amp; Direct</h3><div class="colors"></div>
+        <p>I make stoneware teacups in small batches for everyday use.</p></article><article><small>03</small>
+        <h3>Quiet &amp; Poetic</h3><div class="colors"></div>
+        <p>I shape stoneware cups for the quiet minutes between waking up and the first sip of tea.</p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_ede1bad5b52a45439f673b37b18e9dc2&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Warm &amp; Personal&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Clear &amp; Direct&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Quiet &amp; Poetic&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  },
+  &quot;DescriptionGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_ede1bad5b52a45439f673b37b18e9dc2&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;descriptions&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;description&quot;: &quot;I make stoneware cups, and I hope you find one here that you reach for every morning.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;description&quot;: &quot;I make stoneware teacups in small batches for everyday use.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;description&quot;: &quot;I shape stoneware cups for the quiet minutes between waking up and the first sip of tea.&quot;
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details></section><footer>Weave &nbsp; / &nbsp; option_generation_test_runner</footer></main></body></html>
