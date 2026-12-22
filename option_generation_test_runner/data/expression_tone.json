@@ -1,0 +1,13 @@
+{
+  "purpose": "Introduce this creator in three voices with exactly the same underlying facts.",
+  "description_format": {
+    "sentence_count": 1,
+    "maximum_words": 26
+  },
+  "guidance": [
+    "Write one complete first-person introduction per option, including the exact creator_name in every sentence. Respect spelling, punctuation and capitalization.",
+    "Use context.meaning as the one shared factual statement. Preserve every fact and the same speaker, work and purpose in all three introductions.",
+    "Only change the tone using diction, rhythm and sentence structure. Match each option’s title.text and make the three voices distinguishable.",
+    "Do not invent details, change the offering, add claims, or repeat a sentence. Return only the introduction itself, with no labels, quotations or commentary."
+  ]
+}
