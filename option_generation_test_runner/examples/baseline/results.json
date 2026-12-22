@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-22T07:37:00+00:00",
+  "mode": "replay",
+  "model": "gpt-6.2-sol",
+  "policy_version": "1.5",
+  "threshold": 4,
+  "tone_variant": "original v1.4",
+  "wire": "policy fixtures → result schemas",
+  "requested_stages": [
+    "expression_tone"
+  ],
+  "stages": [
+    {
+      "stage": "expression_tone",
+      "interview": "creator_profile_interview",
+      "request_id": "req_ede1bad5b52a45439f673b37b18e9dc2",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_ede1bad5b52a45439f673b37b18e9dc2",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Warm & Personal",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "Clear & Direct",
+              "color_codes": null
+            },
+            {
+              "option_id": "3",
+              "title": "Quiet & Poetic",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        },
+        "DescriptionGenerationResult": {
+          "request_id": "req_ede1bad5b52a45439f673b37b18e9dc2",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "descriptions": [
+            {
+              "option_id": "1",
+              "description": "I make stoneware cups, and I hope you find one here that you reach for every morning."
+            },
+            {
+              "option_id": "2",
+              "description": "I make stoneware teacups in small batches for everyday use."
+            },
+            {
+              "option_id": "3",
+              "description": "I shape stoneware cups for the quiet minutes between waking up and the first sip of tea."
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "PASS",
+        "policy": "FAIL",
+        "theme": "PENDING",
+        "name_and_sentences": "FAIL",
+        "meaning": "PENDING",
+        "voices": "PENDING"
+      },
+      "meaning": "Mina makes stoneware teacups in small batches for everyday use.",
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Warm & Personal"
+          },
+          "description": "I make stoneware cups, and I hope you find one here that you reach for every morning."
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Clear & Direct"
+          },
+          "description": "I make stoneware teacups in small batches for everyday use."
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Quiet & Poetic"
+          },
+          "description": "I shape stoneware cups for the quiet minutes between waking up and the first sip of tea."
+        }
+      ],
+      "issue": {
+        "code": "content",
+        "message": "1: missing exact creator_name | 2: missing exact creator_name | 3: missing exact creator_name",
+        "retryable": false
+      },
+      "status": "FAIL"
+    }
+  ],
+  "summary": {
+    "FAIL": 1
+  },
+  "api_calls": 0,
+  "remaining": []
+}

@@ -1,0 +1,1102 @@
+{
+  "generated_at": "2026-12-22T07:36:59+00:00",
+  "mode": "replay",
+  "model": "gpt-6.2-sol",
+  "policy_version": "1.5",
+  "threshold": 4,
+  "tone_variant": "name and shared meaning",
+  "wire": "policy fixtures → result schemas",
+  "requested_stages": [
+    "expression_tone",
+    "first_impression",
+    "visual_style",
+    "symbol_motif",
+    "symbol_form",
+    "lettering_direction",
+    "color_direction",
+    "profile_image_concepts",
+    "desired_impression",
+    "visual_world",
+    "composition",
+    "color_atmosphere",
+    "visual_presence",
+    "cover_image_concepts"
+  ],
+  "stages": [
+    {
+      "stage": "expression_tone",
+      "interview": "creator_profile_interview",
+      "request_id": "req_0a130b6235664caa85754217895f4aa0",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_0a130b6235664caa85754217895f4aa0",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Warm & Personal",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "Clear & Direct",
+              "color_codes": null
+            },
+            {
+              "option_id": "3",
+              "title": "Quiet & Poetic",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        },
+        "DescriptionGenerationResult": {
+          "request_id": "req_0a130b6235664caa85754217895f4aa0",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "descriptions": [
+            {
+              "option_id": "1",
+              "description": "Hi, I’m Mina, and I make stoneware teacups in small batches for your daily cup of tea."
+            },
+            {
+              "option_id": "2",
+              "description": "I’m Mina, a maker of small-batch stoneware teacups for everyday use."
+            },
+            {
+              "option_id": "3",
+              "description": "I’m Mina, shaping stoneware teacups a few at a time for the quiet rhythm of daily tea."
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "PASS",
+        "policy": "PASS",
+        "theme": "PENDING",
+        "name_and_sentences": "PASS",
+        "meaning": "PENDING",
+        "voices": "PENDING"
+      },
+      "meaning": "Mina makes stoneware teacups in small batches for everyday use.",
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Warm & Personal"
+          },
+          "description": "Hi, I’m Mina, and I make stoneware teacups in small batches for your daily cup of tea."
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Clear & Direct"
+          },
+          "description": "I’m Mina, a maker of small-batch stoneware teacups for everyday use."
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Quiet & Poetic"
+          },
+          "description": "I’m Mina, shaping stoneware teacups a few at a time for the quiet rhythm of daily tea."
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "first_impression",
+      "interview": "profile_image_interview",
+      "request_id": "req_50d62e5d77544ae0be3d4259a98e0865",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_50d62e5d77544ae0be3d4259a98e0865",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Warm and unhurried",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "Bright and playful",
+              "color_codes": null
+            },
+            {
+              "option_id": "3",
+              "title": "Calm and familiar",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "N/A",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Warm and unhurried"
+          }
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Bright and playful"
+          }
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Calm and familiar"
+          }
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "visual_style",
+      "interview": "profile_image_interview",
+      "request_id": "req_4fc1c51677b5433cba0712b7b53c1f50",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_4fc1c51677b5433cba0712b7b53c1f50",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Hand-drawn ink lines",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "Cut paper shapes",
+              "color_codes": null
+            },
+            {
+              "option_id": "3",
+              "title": "Soft watercolor washes",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "N/A",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Hand-drawn ink lines"
+          }
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Cut paper shapes"
+          }
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Soft watercolor washes"
+          }
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "symbol_motif",
+      "interview": "profile_image_interview",
+      "request_id": "req_3df63181a9444656a9f5aafce02071a7",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_3df63181a9444656a9f5aafce02071a7",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Teacup",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "Potter’s wheel",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "N/A",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Teacup"
+          }
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Potter’s wheel"
+          }
+        },
+        {
+          "option_id": "lettering_only",
+          "title": {
+            "text": "Lettering Only"
+          }
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "symbol_form",
+      "interview": "profile_image_interview",
+      "request_id": "req_1283b1a254b04e7ab7b65bf5ef668d40",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_1283b1a254b04e7ab7b65bf5ef668d40",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Open Rim Outline",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "Solid Cup Silhouette",
+              "color_codes": null
+            },
+            {
+              "option_id": "3",
+              "title": "Continuous Loop Handle",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        },
+        "DescriptionGenerationResult": {
+          "request_id": "req_1283b1a254b04e7ab7b65bf5ef668d40",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "descriptions": [
+            {
+              "option_id": "1",
+              "description": "A small break in the rim keeps the cup light and gives the ink line a handmade feel."
+            },
+            {
+              "option_id": "2",
+              "description": "A filled shape keeps the cup recognizable even when your profile image appears beside a short comment."
+            },
+            {
+              "option_id": "3",
+              "description": "One looping line connects the handle to the bowl, drawing attention to how the cup might feel in your hand."
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "PASS",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Open Rim Outline"
+          },
+          "description": "A small break in the rim keeps the cup light and gives the ink line a handmade feel."
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Solid Cup Silhouette"
+          },
+          "description": "A filled shape keeps the cup recognizable even when your profile image appears beside a short comment."
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Continuous Loop Handle"
+          },
+          "description": "One looping line connects the handle to the bowl, drawing attention to how the cup might feel in your hand."
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "lettering_direction",
+      "interview": "profile_image_interview",
+      "request_id": "req_f506eb6897944fdcb12be9e9cba543e3",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_f506eb6897944fdcb12be9e9cba543e3",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Rounded Small Caps",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "Fine Brush Script",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        },
+        "DescriptionGenerationResult": {
+          "request_id": "req_f506eb6897944fdcb12be9e9cba543e3",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "descriptions": [
+            {
+              "option_id": "1",
+              "description": "Rounded letters echo the curve of the rim and keep your name easy to read at a small size."
+            },
+            {
+              "option_id": "2",
+              "description": "A fine brushstroke carries the movement of the ink drawing into your name."
+            },
+            {
+              "option_id": "no_lettering",
+              "description": "Leaving out the name gives the cup more room and keeps its outline clear in a small circle."
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "PASS",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Rounded Small Caps"
+          },
+          "description": "Rounded letters echo the curve of the rim and keep your name easy to read at a small size."
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Fine Brush Script"
+          },
+          "description": "A fine brushstroke carries the movement of the ink drawing into your name."
+        },
+        {
+          "option_id": "no_lettering",
+          "title": {
+            "text": "No Lettering"
+          },
+          "description": "Leaving out the name gives the cup more room and keeps its outline clear in a small circle."
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "color_direction",
+      "interview": "profile_image_interview",
+      "request_id": "req_e39619f50ab1464a93be8708ae3d6f57",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_e39619f50ab1464a93be8708ae3d6f57",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Cream and Walnut",
+              "color_codes": [
+                "#FAF1DF",
+                "#563927"
+              ]
+            },
+            {
+              "option_id": "2",
+              "title": "Mist and Pine",
+              "color_codes": [
+                "#E3EFEB",
+                "#103E34"
+              ]
+            },
+            {
+              "option_id": "3",
+              "title": "Chalk and Terracotta",
+              "color_codes": [
+                "#FFF9F0",
+                "#963D2A"
+              ]
+            }
+          ],
+          "error": null
+        },
+        "DescriptionGenerationResult": {
+          "request_id": "req_e39619f50ab1464a93be8708ae3d6f57",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "descriptions": [
+            {
+              "option_id": "1",
+              "description": "Dark walnut lines stand out on warm cream while keeping the cup soft and familiar."
+            },
+            {
+              "option_id": "2",
+              "description": "Deep pine ink on pale mist keeps the rim distinct and gives the drawing a cooler, quieter feel."
+            },
+            {
+              "option_id": "3",
+              "description": "Terracotta against chalk brings the color of fired clay into the mark while keeping the lettering clear."
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "PASS",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Cream and Walnut"
+          },
+          "color_codes": [
+            "#FAF1DF",
+            "#563927"
+          ],
+          "description": "Dark walnut lines stand out on warm cream while keeping the cup soft and familiar."
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Mist and Pine"
+          },
+          "color_codes": [
+            "#E3EFEB",
+            "#103E34"
+          ],
+          "description": "Deep pine ink on pale mist keeps the rim distinct and gives the drawing a cooler, quieter feel."
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Chalk and Terracotta"
+          },
+          "color_codes": [
+            "#FFF9F0",
+            "#963D2A"
+          ],
+          "description": "Terracotta against chalk brings the color of fired clay into the mark while keeping the lettering clear."
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "profile_image_concepts",
+      "interview": "profile_image_interview",
+      "request_id": "req_ae6d25598cad42c5a2ec5569eae2a003",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_ae6d25598cad42c5a2ec5569eae2a003",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Close Framed Cup",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "Curved Name Below",
+              "color_codes": null
+            },
+            {
+              "option_id": "3",
+              "title": "Air Around the Rim",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        },
+        "DescriptionGenerationResult": {
+          "request_id": "req_ae6d25598cad42c5a2ec5569eae2a003",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "descriptions": [
+            {
+              "option_id": "1",
+              "description": "The cup fills most of the circle, with Mina in small caps below it. The larger outline stays recognizable in a small avatar."
+            },
+            {
+              "option_id": "2",
+              "description": "The small caps follow the bottom curve of the cup. The shared curve makes the name and drawing feel like a single mark."
+            },
+            {
+              "option_id": "3",
+              "description": "A wider cream margin surrounds the walnut outline and the name. That open space keeps the rim clear of the circular crop."
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "PASS",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Close Framed Cup"
+          },
+          "description": "The cup fills most of the circle, with Mina in small caps below it. The larger outline stays recognizable in a small avatar."
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Curved Name Below"
+          },
+          "description": "The small caps follow the bottom curve of the cup. The shared curve makes the name and drawing feel like a single mark."
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Air Around the Rim"
+          },
+          "description": "A wider cream margin surrounds the walnut outline and the name. That open space keeps the rim clear of the circular crop."
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "desired_impression",
+      "interview": "cover_image_interview",
+      "request_id": "req_ef866783d44d4db49ec6fce5dcf089fc",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_ef866783d44d4db49ec6fce5dcf089fc",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "A quiet morning",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "A welcoming table",
+              "color_codes": null
+            },
+            {
+              "option_id": "3",
+              "title": "A spark of curiosity",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "N/A",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "A quiet morning"
+          }
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "A welcoming table"
+          }
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "A spark of curiosity"
+          }
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "visual_world",
+      "interview": "cover_image_interview",
+      "request_id": "req_9bb2da3a1b85455a810dc0d3befff768",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_9bb2da3a1b85455a810dc0d3befff768",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Sunlit kitchen table",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "Pottery studio shelves",
+              "color_codes": null
+            },
+            {
+              "option_id": "3",
+              "title": "Layers of glazed clay",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "N/A",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Sunlit kitchen table"
+          }
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Pottery studio shelves"
+          }
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Layers of glazed clay"
+          }
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "composition",
+      "interview": "cover_image_interview",
+      "request_id": "req_5e2475f5f32e4cb48885f0a682d9008f",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_5e2475f5f32e4cb48885f0a682d9008f",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Cup Right of Center",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "Centered Cup",
+              "color_codes": null
+            },
+            {
+              "option_id": "3",
+              "title": "Low Horizontal Arrangement",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        },
+        "DescriptionGenerationResult": {
+          "request_id": "req_5e2475f5f32e4cb48885f0a682d9008f",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "descriptions": [
+            {
+              "option_id": "1",
+              "description": "Placing the cup just right of center leaves a quiet stretch of tabletop on the left and keeps the handle away from the edge."
+            },
+            {
+              "option_id": "2",
+              "description": "A centered cup gives the eye an immediate resting place and keeps the silhouette visible in a narrower crop."
+            },
+            {
+              "option_id": "3",
+              "description": "Grouping the cup and its shadow along the lower third leaves space above them for morning light."
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "PASS",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Cup Right of Center"
+          },
+          "description": "Placing the cup just right of center leaves a quiet stretch of tabletop on the left and keeps the handle away from the edge."
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Centered Cup"
+          },
+          "description": "A centered cup gives the eye an immediate resting place and keeps the silhouette visible in a narrower crop."
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Low Horizontal Arrangement"
+          },
+          "description": "Grouping the cup and its shadow along the lower third leaves space above them for morning light."
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "color_atmosphere",
+      "interview": "cover_image_interview",
+      "request_id": "req_c480548be36b4f06854d8f35578ca5ec",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_c480548be36b4f06854d8f35578ca5ec",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Oat and Honey",
+              "color_codes": [
+                "#FAF1DE",
+                "#80542D",
+                "#DEA549"
+              ]
+            },
+            {
+              "option_id": "2",
+              "title": "Linen and Slate",
+              "color_codes": [
+                "#F3F0EA",
+                "#405465",
+                "#A3B8C8"
+              ]
+            },
+            {
+              "option_id": "3",
+              "title": "Sage and Clay",
+              "color_codes": [
+                "#D5DDC8",
+                "#8E4633",
+                "#F8E8D2"
+              ]
+            }
+          ],
+          "error": null
+        },
+        "DescriptionGenerationResult": {
+          "request_id": "req_c480548be36b4f06854d8f35578ca5ec",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "descriptions": [
+            {
+              "option_id": "1",
+              "description": "Warm oat tones soften the tabletop while a honey highlight draws the eye to the brown rim."
+            },
+            {
+              "option_id": "2",
+              "description": "A slate cup against pale linen catches the eye without losing the cool stillness of early morning."
+            },
+            {
+              "option_id": "3",
+              "description": "Muted sage makes the warmth of the clay stand out while keeping the kitchen restful."
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "PASS",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Oat and Honey"
+          },
+          "color_codes": [
+            "#FAF1DE",
+            "#80542D",
+            "#DEA549"
+          ],
+          "description": "Warm oat tones soften the tabletop while a honey highlight draws the eye to the brown rim."
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Linen and Slate"
+          },
+          "color_codes": [
+            "#F3F0EA",
+            "#405465",
+            "#A3B8C8"
+          ],
+          "description": "A slate cup against pale linen catches the eye without losing the cool stillness of early morning."
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Sage and Clay"
+          },
+          "color_codes": [
+            "#D5DDC8",
+            "#8E4633",
+            "#F8E8D2"
+          ],
+          "description": "Muted sage makes the warmth of the clay stand out while keeping the kitchen restful."
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "visual_presence",
+      "interview": "cover_image_interview",
+      "request_id": "req_ba23463ce9394bc3a3e5807a45c75f60",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_ba23463ce9394bc3a3e5807a45c75f60",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Quiet & Minimal",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "Balanced",
+              "color_codes": null
+            },
+            {
+              "option_id": "3",
+              "title": "Bold & Immersive",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        },
+        "DescriptionGenerationResult": {
+          "request_id": "req_ba23463ce9394bc3a3e5807a45c75f60",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "descriptions": [
+            {
+              "option_id": "1",
+              "description": "A smooth background and faint shadows leave the rim of the cup as the first thing visitors notice."
+            },
+            {
+              "option_id": "2",
+              "description": "A little grain in the tabletop adds warmth while the cup remains the clearest shape."
+            },
+            {
+              "option_id": "3",
+              "description": "Stronger shadows and layered textures bring out the grain of the wood and the surface of the glaze."
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "PASS",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Quiet & Minimal"
+          },
+          "description": "A smooth background and faint shadows leave the rim of the cup as the first thing visitors notice."
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "Balanced"
+          },
+          "description": "A little grain in the tabletop adds warmth while the cup remains the clearest shape."
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Bold & Immersive"
+          },
+          "description": "Stronger shadows and layered textures bring out the grain of the wood and the surface of the glaze."
+        }
+      ],
+      "status": "LOCAL"
+    },
+    {
+      "stage": "cover_image_concepts",
+      "interview": "cover_image_interview",
+      "request_id": "req_b67568cd398d4ef29c3011070ed00acd",
+      "results": {
+        "TitleGenerationResult": {
+          "request_id": "req_b67568cd398d4ef29c3011070ed00acd",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "titles": [
+            {
+              "option_id": "1",
+              "title": "Light Through Linen",
+              "color_codes": null
+            },
+            {
+              "option_id": "2",
+              "title": "A Ribbon of Steam",
+              "color_codes": null
+            },
+            {
+              "option_id": "3",
+              "title": "Glaze in Sunlight",
+              "color_codes": null
+            }
+          ],
+          "error": null
+        },
+        "DescriptionGenerationResult": {
+          "request_id": "req_b67568cd398d4ef29c3011070ed00acd",
+          "capability_id": "option_generation",
+          "execution_id": "option_generation",
+          "status": "completed",
+          "descriptions": [
+            {
+              "option_id": "1",
+              "description": "Filtered sunlight softens the shadow of the cup, giving the kitchen the unhurried mood you wanted."
+            },
+            {
+              "option_id": "2",
+              "description": "A narrow curl of steam catches the light above the cup, suggesting a moment just before the first sip."
+            },
+            {
+              "option_id": "3",
+              "description": "A small honey-colored reflection along the rim draws attention to the finish of the handmade stoneware."
+            }
+          ],
+          "error": null
+        }
+      },
+      "checks": {
+        "titles": "PASS",
+        "descriptions": "PASS",
+        "policy": "PASS",
+        "theme": "PENDING"
+      },
+      "options": [
+        {
+          "option_id": "1",
+          "title": {
+            "text": "Light Through Linen"
+          },
+          "description": "Filtered sunlight softens the shadow of the cup, giving the kitchen the unhurried mood you wanted."
+        },
+        {
+          "option_id": "2",
+          "title": {
+            "text": "A Ribbon of Steam"
+          },
+          "description": "A narrow curl of steam catches the light above the cup, suggesting a moment just before the first sip."
+        },
+        {
+          "option_id": "3",
+          "title": {
+            "text": "Glaze in Sunlight"
+          },
+          "description": "A small honey-colored reflection along the rim draws attention to the finish of the handmade stoneware."
+        }
+      ],
+      "status": "LOCAL"
+    }
+  ],
+  "summary": {
+    "LOCAL": 14
+  },
+  "api_calls": 0,
+  "remaining": []
+}

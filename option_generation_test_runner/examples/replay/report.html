@@ -1,0 +1,690 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>Weave · Option generation report</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#18332d;font:15px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+main{width:min(1100px,94%);margin:2rem auto 5rem}.brand,footer,small{font:600 11px/1.5 ui-monospace,monospace;letter-spacing:1.3px}
+.brand{padding:0 4px 18px}.brand span{float:right;letter-spacing:0;font-weight:400}
+header{padding:clamp(18px,4vw,44px);border-radius:22px;background:#123e37;color:white}
+header small{color:#b1ddce}h1{margin:10px 0;font:normal clamp(35px,6vw,58px)/1.1 Georgia,serif;letter-spacing:-1.2px}
+header p{color:#dfebe4;max-width:650px}p{margin:.7em 0}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1em;border-top:1px solid #57746d;padding-top:1.2em;margin-top:2em}
+.metrics strong{display:block;font-size:28px;font-weight:500}.metrics span{font-size:13px;color:#bddbd0}.meta,footer{color:#577169;font-size:12px}
+h2{margin:2em 0 .65em;font-size:18px;font-weight:600}details.stage{background:#fff;border:1px solid #dae1da;border-radius:12px;margin:8px 0}
+summary{cursor:pointer;display:flex;align-items:center;gap:10px;padding:17px;list-style:none;font-weight:500}summary::-webkit-details-marker{display:none}
+summary::before{content:'+';font:18px monospace;color:#54756c}details[open]>summary::before{content:'−'}
+summary .badge{margin-left:auto}summary:hover{color:#00765b}.badge{display:inline-block;padding:4px 10px;border-radius:18px;background:#f0f2ee;color:#455c56;font-size:12px}
+.PASS.badge,.LOCAL.badge{background:#def2e8;color:#136248}.PENDING.badge{background:#fff2d8;color:#775517}
+.FAIL.badge,.ERROR.badge,.issue{background:#ffe6dc;color:#952f1d}.issue{padding:9px;border-radius:8px}
+.body{padding:0 18px 12px}.tags,.colors{display:flex;gap:6px;flex-wrap:wrap}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+article{border-radius:10px;background:#f5f7f4;padding:16px;overflow-wrap:anywhere}article small{color:#56796e}h3{font-size:16px;margin:.3em 0}
+article p{font:17px/1.5 Georgia,serif}aside{border-top:1px solid #cedcd5;padding-top:10px;font-size:13px}
+.colors span{font:11px monospace;display:flex;gap:4px;align-items:center}.colors i{display:inline-block;width:21px;height:21px;border-radius:50%;border:1px solid #0002}
+.raw summary{font-size:13px;padding:12px 0 0;color:#49685e}pre{padding:18px;background:#163531;color:#deeee6;overflow:auto;max-height:430px;border-radius:10px;font:13px/1.6 monospace}
+footer{margin-top:3em}@media(max-width:700px){.cards{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.brand span{float:none;display:block}summary{padding:12px}.badge{font-size:11px}.meta{overflow-wrap:anywhere}}
+</style></head>
+<body><main><div class="brand"><b>RESONANCE</b> / WEAVE <span>2026-12-22T07:36:59+00:00</span></div>
+<header><small>OPTION GENERATION &nbsp; / &nbsp; POLICY 1.5</small>
+<h1>Fixture replay</h1><p>Saved examples only. No API calls. Theme, factual equivalence and tone need a live Sol evaluation.</p><div class="metrics"><div><strong>14</strong><span>Stages checked</span></div><div><strong>14</strong><span>Local passes</span></div><div><strong>0</strong><span>Issues</span></div><div><strong>0</strong><span>Sol evaluations</span></div></div></header>
+<p class="meta">Expression tone · name and shared meaning &nbsp; / &nbsp; policy fixtures → result schemas &nbsp; / &nbsp; gpt-6.2-sol</p>
+<section><h2>Creator profile interview</h2><details class="stage LOCAL" open><summary><span>Expression tone</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Description schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span><span class="badge PASS">Name &amp; format · pass</span><span class="badge PENDING">Same facts · pending</span><span class="badge PENDING">Distinct tones · pending</span></div><p><b>Shared meaning</b> · Mina makes stoneware teacups in small batches for everyday use.</p><div class="cards"><article><small>01</small>
+        <h3>Warm &amp; Personal</h3><div class="colors"></div>
+        <p>Hi, I’m Mina, and I make stoneware teacups in small batches for your daily cup of tea.</p></article><article><small>02</small>
+        <h3>Clear &amp; Direct</h3><div class="colors"></div>
+        <p>I’m Mina, a maker of small-batch stoneware teacups for everyday use.</p></article><article><small>03</small>
+        <h3>Quiet &amp; Poetic</h3><div class="colors"></div>
+        <p>I’m Mina, shaping stoneware teacups a few at a time for the quiet rhythm of daily tea.</p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_0a130b6235664caa85754217895f4aa0&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Warm &amp; Personal&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Clear &amp; Direct&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Quiet &amp; Poetic&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  },
+  &quot;DescriptionGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_0a130b6235664caa85754217895f4aa0&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;descriptions&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;description&quot;: &quot;Hi, I’m Mina, and I make stoneware teacups in small batches for your daily cup of tea.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;description&quot;: &quot;I’m Mina, a maker of small-batch stoneware teacups for everyday use.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;description&quot;: &quot;I’m Mina, shaping stoneware teacups a few at a time for the quiet rhythm of daily tea.&quot;
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details></section><section><h2>Profile image interview</h2><details class="stage LOCAL"><summary><span>First impression</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Warm and unhurried</h3><div class="colors"></div>
+        <p></p></article><article><small>02</small>
+        <h3>Bright and playful</h3><div class="colors"></div>
+        <p></p></article><article><small>03</small>
+        <h3>Calm and familiar</h3><div class="colors"></div>
+        <p></p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_50d62e5d77544ae0be3d4259a98e0865&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Warm and unhurried&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Bright and playful&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Calm and familiar&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details><details class="stage LOCAL"><summary><span>Visual style</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Hand-drawn ink lines</h3><div class="colors"></div>
+        <p></p></article><article><small>02</small>
+        <h3>Cut paper shapes</h3><div class="colors"></div>
+        <p></p></article><article><small>03</small>
+        <h3>Soft watercolor washes</h3><div class="colors"></div>
+        <p></p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_4fc1c51677b5433cba0712b7b53c1f50&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Hand-drawn ink lines&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Cut paper shapes&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Soft watercolor washes&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details><details class="stage LOCAL"><summary><span>Symbol motif</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Teacup</h3><div class="colors"></div>
+        <p></p></article><article><small>02</small>
+        <h3>Potter’s wheel</h3><div class="colors"></div>
+        <p></p></article><article><small>Fixed</small>
+        <h3>Lettering Only</h3><div class="colors"></div>
+        <p></p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_3df63181a9444656a9f5aafce02071a7&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Teacup&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Potter’s wheel&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details><details class="stage LOCAL"><summary><span>Symbol form</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Description schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Open Rim Outline</h3><div class="colors"></div>
+        <p>A small break in the rim keeps the cup light and gives the ink line a handmade feel.</p></article><article><small>02</small>
+        <h3>Solid Cup Silhouette</h3><div class="colors"></div>
+        <p>A filled shape keeps the cup recognizable even when your profile image appears beside a short comment.</p></article><article><small>03</small>
+        <h3>Continuous Loop Handle</h3><div class="colors"></div>
+        <p>One looping line connects the handle to the bowl, drawing attention to how the cup might feel in your hand.</p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_1283b1a254b04e7ab7b65bf5ef668d40&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Open Rim Outline&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Solid Cup Silhouette&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Continuous Loop Handle&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  },
+  &quot;DescriptionGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_1283b1a254b04e7ab7b65bf5ef668d40&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;descriptions&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;description&quot;: &quot;A small break in the rim keeps the cup light and gives the ink line a handmade feel.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;description&quot;: &quot;A filled shape keeps the cup recognizable even when your profile image appears beside a short comment.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;description&quot;: &quot;One looping line connects the handle to the bowl, drawing attention to how the cup might feel in your hand.&quot;
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details><details class="stage LOCAL"><summary><span>Lettering direction</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Description schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Rounded Small Caps</h3><div class="colors"></div>
+        <p>Rounded letters echo the curve of the rim and keep your name easy to read at a small size.</p></article><article><small>02</small>
+        <h3>Fine Brush Script</h3><div class="colors"></div>
+        <p>A fine brushstroke carries the movement of the ink drawing into your name.</p></article><article><small>Fixed</small>
+        <h3>No Lettering</h3><div class="colors"></div>
+        <p>Leaving out the name gives the cup more room and keeps its outline clear in a small circle.</p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_f506eb6897944fdcb12be9e9cba543e3&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Rounded Small Caps&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Fine Brush Script&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  },
+  &quot;DescriptionGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_f506eb6897944fdcb12be9e9cba543e3&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;descriptions&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;description&quot;: &quot;Rounded letters echo the curve of the rim and keep your name easy to read at a small size.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;description&quot;: &quot;A fine brushstroke carries the movement of the ink drawing into your name.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;no_lettering&quot;,
+        &quot;description&quot;: &quot;Leaving out the name gives the cup more room and keeps its outline clear in a small circle.&quot;
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details><details class="stage LOCAL"><summary><span>Color direction</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Description schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Cream and Walnut</h3><div class="colors"><span><i style="background:#FAF1DF"></i>#FAF1DF</span><span><i style="background:#563927"></i>#563927</span></div>
+        <p>Dark walnut lines stand out on warm cream while keeping the cup soft and familiar.</p></article><article><small>02</small>
+        <h3>Mist and Pine</h3><div class="colors"><span><i style="background:#E3EFEB"></i>#E3EFEB</span><span><i style="background:#103E34"></i>#103E34</span></div>
+        <p>Deep pine ink on pale mist keeps the rim distinct and gives the drawing a cooler, quieter feel.</p></article><article><small>03</small>
+        <h3>Chalk and Terracotta</h3><div class="colors"><span><i style="background:#FFF9F0"></i>#FFF9F0</span><span><i style="background:#963D2A"></i>#963D2A</span></div>
+        <p>Terracotta against chalk brings the color of fired clay into the mark while keeping the lettering clear.</p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_e39619f50ab1464a93be8708ae3d6f57&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Cream and Walnut&quot;,
+        &quot;color_codes&quot;: [
+          &quot;#FAF1DF&quot;,
+          &quot;#563927&quot;
+        ]
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Mist and Pine&quot;,
+        &quot;color_codes&quot;: [
+          &quot;#E3EFEB&quot;,
+          &quot;#103E34&quot;
+        ]
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Chalk and Terracotta&quot;,
+        &quot;color_codes&quot;: [
+          &quot;#FFF9F0&quot;,
+          &quot;#963D2A&quot;
+        ]
+      }
+    ],
+    &quot;error&quot;: null
+  },
+  &quot;DescriptionGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_e39619f50ab1464a93be8708ae3d6f57&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;descriptions&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;description&quot;: &quot;Dark walnut lines stand out on warm cream while keeping the cup soft and familiar.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;description&quot;: &quot;Deep pine ink on pale mist keeps the rim distinct and gives the drawing a cooler, quieter feel.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;description&quot;: &quot;Terracotta against chalk brings the color of fired clay into the mark while keeping the lettering clear.&quot;
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details><details class="stage LOCAL"><summary><span>Profile image concepts</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Description schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Close Framed Cup</h3><div class="colors"></div>
+        <p>The cup fills most of the circle, with Mina in small caps below it. The larger outline stays recognizable in a small avatar.</p></article><article><small>02</small>
+        <h3>Curved Name Below</h3><div class="colors"></div>
+        <p>The small caps follow the bottom curve of the cup. The shared curve makes the name and drawing feel like a single mark.</p></article><article><small>03</small>
+        <h3>Air Around the Rim</h3><div class="colors"></div>
+        <p>A wider cream margin surrounds the walnut outline and the name. That open space keeps the rim clear of the circular crop.</p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_ae6d25598cad42c5a2ec5569eae2a003&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Close Framed Cup&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Curved Name Below&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Air Around the Rim&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  },
+  &quot;DescriptionGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_ae6d25598cad42c5a2ec5569eae2a003&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;descriptions&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;description&quot;: &quot;The cup fills most of the circle, with Mina in small caps below it. The larger outline stays recognizable in a small avatar.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;description&quot;: &quot;The small caps follow the bottom curve of the cup. The shared curve makes the name and drawing feel like a single mark.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;description&quot;: &quot;A wider cream margin surrounds the walnut outline and the name. That open space keeps the rim clear of the circular crop.&quot;
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details></section><section><h2>Cover image interview</h2><details class="stage LOCAL"><summary><span>Desired impression</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>A quiet morning</h3><div class="colors"></div>
+        <p></p></article><article><small>02</small>
+        <h3>A welcoming table</h3><div class="colors"></div>
+        <p></p></article><article><small>03</small>
+        <h3>A spark of curiosity</h3><div class="colors"></div>
+        <p></p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_ef866783d44d4db49ec6fce5dcf089fc&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;A quiet morning&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;A welcoming table&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;A spark of curiosity&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details><details class="stage LOCAL"><summary><span>Visual world</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Sunlit kitchen table</h3><div class="colors"></div>
+        <p></p></article><article><small>02</small>
+        <h3>Pottery studio shelves</h3><div class="colors"></div>
+        <p></p></article><article><small>03</small>
+        <h3>Layers of glazed clay</h3><div class="colors"></div>
+        <p></p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_9bb2da3a1b85455a810dc0d3befff768&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Sunlit kitchen table&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Pottery studio shelves&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Layers of glazed clay&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details><details class="stage LOCAL"><summary><span>Composition</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Description schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Cup Right of Center</h3><div class="colors"></div>
+        <p>Placing the cup just right of center leaves a quiet stretch of tabletop on the left and keeps the handle away from the edge.</p></article><article><small>02</small>
+        <h3>Centered Cup</h3><div class="colors"></div>
+        <p>A centered cup gives the eye an immediate resting place and keeps the silhouette visible in a narrower crop.</p></article><article><small>03</small>
+        <h3>Low Horizontal Arrangement</h3><div class="colors"></div>
+        <p>Grouping the cup and its shadow along the lower third leaves space above them for morning light.</p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_5e2475f5f32e4cb48885f0a682d9008f&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Cup Right of Center&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Centered Cup&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Low Horizontal Arrangement&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  },
+  &quot;DescriptionGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_5e2475f5f32e4cb48885f0a682d9008f&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;descriptions&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;description&quot;: &quot;Placing the cup just right of center leaves a quiet stretch of tabletop on the left and keeps the handle away from the edge.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;description&quot;: &quot;A centered cup gives the eye an immediate resting place and keeps the silhouette visible in a narrower crop.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;description&quot;: &quot;Grouping the cup and its shadow along the lower third leaves space above them for morning light.&quot;
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details><details class="stage LOCAL"><summary><span>Color atmosphere</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Description schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Oat and Honey</h3><div class="colors"><span><i style="background:#FAF1DE"></i>#FAF1DE</span><span><i style="background:#80542D"></i>#80542D</span><span><i style="background:#DEA549"></i>#DEA549</span></div>
+        <p>Warm oat tones soften the tabletop while a honey highlight draws the eye to the brown rim.</p></article><article><small>02</small>
+        <h3>Linen and Slate</h3><div class="colors"><span><i style="background:#F3F0EA"></i>#F3F0EA</span><span><i style="background:#405465"></i>#405465</span><span><i style="background:#A3B8C8"></i>#A3B8C8</span></div>
+        <p>A slate cup against pale linen catches the eye without losing the cool stillness of early morning.</p></article><article><small>03</small>
+        <h3>Sage and Clay</h3><div class="colors"><span><i style="background:#D5DDC8"></i>#D5DDC8</span><span><i style="background:#8E4633"></i>#8E4633</span><span><i style="background:#F8E8D2"></i>#F8E8D2</span></div>
+        <p>Muted sage makes the warmth of the clay stand out while keeping the kitchen restful.</p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_c480548be36b4f06854d8f35578ca5ec&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Oat and Honey&quot;,
+        &quot;color_codes&quot;: [
+          &quot;#FAF1DE&quot;,
+          &quot;#80542D&quot;,
+          &quot;#DEA549&quot;
+        ]
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Linen and Slate&quot;,
+        &quot;color_codes&quot;: [
+          &quot;#F3F0EA&quot;,
+          &quot;#405465&quot;,
+          &quot;#A3B8C8&quot;
+        ]
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Sage and Clay&quot;,
+        &quot;color_codes&quot;: [
+          &quot;#D5DDC8&quot;,
+          &quot;#8E4633&quot;,
+          &quot;#F8E8D2&quot;
+        ]
+      }
+    ],
+    &quot;error&quot;: null
+  },
+  &quot;DescriptionGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_c480548be36b4f06854d8f35578ca5ec&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;descriptions&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;description&quot;: &quot;Warm oat tones soften the tabletop while a honey highlight draws the eye to the brown rim.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;description&quot;: &quot;A slate cup against pale linen catches the eye without losing the cool stillness of early morning.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;description&quot;: &quot;Muted sage makes the warmth of the clay stand out while keeping the kitchen restful.&quot;
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details><details class="stage LOCAL"><summary><span>Visual presence</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Description schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Quiet &amp; Minimal</h3><div class="colors"></div>
+        <p>A smooth background and faint shadows leave the rim of the cup as the first thing visitors notice.</p></article><article><small>02</small>
+        <h3>Balanced</h3><div class="colors"></div>
+        <p>A little grain in the tabletop adds warmth while the cup remains the clearest shape.</p></article><article><small>03</small>
+        <h3>Bold &amp; Immersive</h3><div class="colors"></div>
+        <p>Stronger shadows and layered textures bring out the grain of the wood and the surface of the glaze.</p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_ba23463ce9394bc3a3e5807a45c75f60&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Quiet &amp; Minimal&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;Balanced&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Bold &amp; Immersive&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  },
+  &quot;DescriptionGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_ba23463ce9394bc3a3e5807a45c75f60&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;descriptions&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;description&quot;: &quot;A smooth background and faint shadows leave the rim of the cup as the first thing visitors notice.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;description&quot;: &quot;A little grain in the tabletop adds warmth while the cup remains the clearest shape.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;description&quot;: &quot;Stronger shadows and layered textures bring out the grain of the wood and the surface of the glaze.&quot;
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details><details class="stage LOCAL"><summary><span>Cover image concepts</span><span class="badge LOCAL">Local checks passed</span></summary>
+    <div class="body"><div class="tags"><span class="badge PASS">Title schema · pass</span><span class="badge PASS">Description schema · pass</span><span class="badge PASS">Policy checks · pass</span><span class="badge PENDING">Theme · pending</span></div><div class="cards"><article><small>01</small>
+        <h3>Light Through Linen</h3><div class="colors"></div>
+        <p>Filtered sunlight softens the shadow of the cup, giving the kitchen the unhurried mood you wanted.</p></article><article><small>02</small>
+        <h3>A Ribbon of Steam</h3><div class="colors"></div>
+        <p>A narrow curl of steam catches the light above the cup, suggesting a moment just before the first sip.</p></article><article><small>03</small>
+        <h3>Glaze in Sunlight</h3><div class="colors"></div>
+        <p>A small honey-colored reflection along the rim draws attention to the finish of the handmade stoneware.</p></article></div>
+    <details class="raw"><summary>Inspect result JSON</summary><pre>{
+  &quot;TitleGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_b67568cd398d4ef29c3011070ed00acd&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;titles&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;title&quot;: &quot;Light Through Linen&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;title&quot;: &quot;A Ribbon of Steam&quot;,
+        &quot;color_codes&quot;: null
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;title&quot;: &quot;Glaze in Sunlight&quot;,
+        &quot;color_codes&quot;: null
+      }
+    ],
+    &quot;error&quot;: null
+  },
+  &quot;DescriptionGenerationResult&quot;: {
+    &quot;request_id&quot;: &quot;req_b67568cd398d4ef29c3011070ed00acd&quot;,
+    &quot;capability_id&quot;: &quot;option_generation&quot;,
+    &quot;execution_id&quot;: &quot;option_generation&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;descriptions&quot;: [
+      {
+        &quot;option_id&quot;: &quot;1&quot;,
+        &quot;description&quot;: &quot;Filtered sunlight softens the shadow of the cup, giving the kitchen the unhurried mood you wanted.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;2&quot;,
+        &quot;description&quot;: &quot;A narrow curl of steam catches the light above the cup, suggesting a moment just before the first sip.&quot;
+      },
+      {
+        &quot;option_id&quot;: &quot;3&quot;,
+        &quot;description&quot;: &quot;A small honey-colored reflection along the rim draws attention to the finish of the handmade stoneware.&quot;
+      }
+    ],
+    &quot;error&quot;: null
+  }
+}</pre></details></div></details></section><footer>Weave &nbsp; / &nbsp; option_generation_test_runner</footer></main></body></html>

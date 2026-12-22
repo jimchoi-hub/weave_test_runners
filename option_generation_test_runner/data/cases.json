@@ -1,0 +1,349 @@
+{
+  "expression_tone": {
+    "interview": "creator_profile_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_description_generation",
+    "context": {
+      "user_response": {
+        "creator_name": "Mina",
+        "intended_experience": "I want people to take a little more time over morning tea.",
+        "resonance_moment": "A friend told me the cup I made was the first thing she reached for every morning.",
+        "vision": "I make small batches of stoneware teacups for everyday use."
+      },
+      "human_context": {
+        "frequencies": {
+          "identity": "Studio potter",
+          "knowing": "I judge a cup by how it feels when I hold it."
+        }
+      }
+    },
+    "meaning": "Mina makes stoneware teacups in small batches for everyday use."
+  },
+  "first_impression": {
+    "interview": "profile_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_generation",
+    "context": {
+      "user_response": {
+        "current_profile_image": null,
+        "reference_images": []
+      },
+      "human_context": {
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "knowing": "I judge a cup by how it feels when I hold it.",
+          "experience": null,
+          "value": "Everyday usefulness"
+        }
+      }
+    }
+  },
+  "visual_style": {
+    "interview": "profile_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_generation",
+    "context": {
+      "user_response": {
+        "current_profile_image": null,
+        "reference_images": [],
+        "first_impression": "Warm and unhurried"
+      },
+      "human_context": {
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "intention": "Make room for an unhurried morning.",
+          "experience": null,
+          "value": "Everyday usefulness"
+        }
+      }
+    }
+  },
+  "symbol_motif": {
+    "interview": "profile_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_generation",
+    "context": {
+      "user_response": {
+        "current_profile_image": null,
+        "reference_images": [],
+        "first_impression": "Warm and unhurried",
+        "visual_style": "Hand-drawn ink lines"
+      },
+      "human_context": {
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "practice": "Wheel-thrown stoneware",
+          "theme": "Morning tea"
+        }
+      }
+    }
+  },
+  "symbol_form": {
+    "interview": "profile_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_description_generation",
+    "context": {
+      "user_response": {
+        "current_profile_image": null,
+        "reference_images": [],
+        "first_impression": "Warm and unhurried",
+        "visual_style": "Hand-drawn ink lines",
+        "symbol_motif": "Teacup",
+        "symbol_mode": "symbol"
+      },
+      "human_context": {
+        "profile": {
+          "creator_name": "Mina"
+        },
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "knowing": "I judge a cup by how it feels when I hold it.",
+          "intention": "Make room for an unhurried morning."
+        }
+      }
+    }
+  },
+  "lettering_direction": {
+    "interview": "profile_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_description_generation",
+    "context": {
+      "user_response": {
+        "current_profile_image": null,
+        "reference_images": [],
+        "first_impression": "Warm and unhurried",
+        "visual_style": "Hand-drawn ink lines",
+        "symbol_motif": "Teacup",
+        "symbol_mode": "symbol",
+        "symbol_form": "Open Rim Outline",
+        "symbol_form_image": null
+      },
+      "human_context": {
+        "profile": {
+          "creator_name": "Mina"
+        },
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand."
+        }
+      }
+    }
+  },
+  "color_direction": {
+    "interview": "profile_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_color_description_generation",
+    "context": {
+      "user_response": {
+        "first_impression": "Warm and unhurried",
+        "visual_style": "Hand-drawn ink lines",
+        "symbol_motif": "Teacup",
+        "symbol_mode": "symbol",
+        "symbol_form": "Open Rim Outline",
+        "lettering_direction": "Rounded Small Caps",
+        "lettering_mode": null,
+        "lettering_direction_image": null
+      },
+      "human_context": {
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "theme": "Morning tea",
+          "intention": "Make room for an unhurried morning."
+        }
+      }
+    }
+  },
+  "profile_image_concepts": {
+    "interview": "profile_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_description_generation",
+    "context": {
+      "user_response": {
+        "first_impression": "Warm and unhurried",
+        "visual_style": "Hand-drawn ink lines",
+        "symbol_motif": "Teacup",
+        "symbol_mode": "symbol",
+        "symbol_form": "Open Rim Outline",
+        "lettering_direction": "Rounded Small Caps",
+        "color_direction": "Cream and Walnut"
+      },
+      "human_context": {
+        "profile": {
+          "creator_name": "Mina"
+        },
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "theme": "Morning tea",
+          "intention": "Make room for an unhurried morning."
+        }
+      }
+    }
+  },
+  "desired_impression": {
+    "interview": "cover_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_generation",
+    "context": {
+      "user_response": {
+        "creator_name": "Mina",
+        "what_they_want_to_share": "Small batches of handmade stoneware teacups.",
+        "profile_visual_context": null,
+        "design_mode": null,
+        "current_cover_image": null,
+        "reference_images": []
+      },
+      "human_context": {
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "knowing": "I judge a cup by how it feels when I hold it."
+        }
+      }
+    }
+  },
+  "visual_world": {
+    "interview": "cover_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_generation",
+    "context": {
+      "user_response": {
+        "business_or_project_name": "Mina",
+        "what_they_want_to_share": "Small batches of handmade stoneware teacups.",
+        "profile_visual_context": null,
+        "design_mode": null,
+        "current_cover_image": null,
+        "reference_images": [],
+        "desired_impression": "A quiet morning"
+      },
+      "human_context": {
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "knowing": "I judge a cup by how it feels when I hold it."
+        }
+      }
+    }
+  },
+  "composition": {
+    "interview": "cover_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_description_generation",
+    "context": {
+      "user_response": {
+        "business_or_project_name": "Mina",
+        "what_they_want_to_share": "Small batches of handmade stoneware teacups.",
+        "profile_visual_context": null,
+        "design_mode": null,
+        "current_cover_image": null,
+        "reference_images": [],
+        "desired_impression": "A quiet morning",
+        "visual_world": "Sunlit kitchen table"
+      },
+      "human_context": {
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "knowing": "I judge a cup by how it feels when I hold it."
+        }
+      }
+    }
+  },
+  "color_atmosphere": {
+    "interview": "cover_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_color_description_generation",
+    "context": {
+      "user_response": {
+        "business_or_project_name": "Mina",
+        "what_they_want_to_share": "Small batches of handmade stoneware teacups.",
+        "profile_visual_context": null,
+        "design_mode": null,
+        "current_cover_image": null,
+        "reference_images": [],
+        "desired_impression": "A quiet morning",
+        "visual_world": "Sunlit kitchen table",
+        "composition": "Cup Right of Center"
+      },
+      "human_context": {
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "knowing": "I judge a cup by how it feels when I hold it."
+        }
+      }
+    }
+  },
+  "visual_presence": {
+    "interview": "cover_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_description_generation",
+    "context": {
+      "user_response": {
+        "business_or_project_name": "Mina",
+        "what_they_want_to_share": "Small batches of handmade stoneware teacups.",
+        "profile_visual_context": null,
+        "design_mode": null,
+        "current_cover_image": null,
+        "reference_images": [],
+        "desired_impression": "A quiet morning",
+        "visual_world": "Sunlit kitchen table",
+        "composition": "Cup Right of Center",
+        "color_atmosphere": "Oat and Honey",
+        "color_codes": [
+          "#FAF1DE",
+          "#80542D",
+          "#DEA549"
+        ]
+      },
+      "human_context": {
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "knowing": "I judge a cup by how it feels when I hold it."
+        }
+      }
+    }
+  },
+  "cover_image_concepts": {
+    "interview": "cover_image_interview",
+    "capability_id": "option_generation",
+    "operation_id": "title_description_generation",
+    "context": {
+      "user_response": {
+        "business_or_project_name": "Mina",
+        "what_they_want_to_share": "Small batches of handmade stoneware teacups.",
+        "profile_visual_context": null,
+        "design_mode": null,
+        "current_cover_image": null,
+        "reference_images": [],
+        "desired_impression": "A quiet morning",
+        "visual_world": "Sunlit kitchen table",
+        "composition": "Cup Right of Center",
+        "color_atmosphere": "Oat and Honey",
+        "color_codes": [
+          "#FAF1DE",
+          "#80542D",
+          "#DEA549"
+        ],
+        "visual_presence": "Balanced",
+        "visual_presence_option_id": "2",
+        "visual_presence_image": null,
+        "additional_notes": "Leave out people and lettering.",
+        "cover_direction": null
+      },
+      "human_context": {
+        "frequencies": {
+          "identity": "Studio potter",
+          "preference": "I like soft edges and visible traces of the hand.",
+          "knowing": "I judge a cup by how it feels when I hold it."
+        }
+      }
+    }
+  }
+}
